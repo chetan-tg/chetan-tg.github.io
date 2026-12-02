@@ -179,4 +179,4 @@ I just went with the flow without a planned itinerary. What followed was this:
 It is a shame that I spent so much time trying to get a close view of Rashtrapati Bhavan and Parliament without success. I get to take nice pictures of presidential/royal palaces and parliaments in so many countries, yet not in my own.
 <br>
 
-That was the end of the trip, with a flight back home the next morning. My shoes got damaged from all the walking I did. You can definitely plan your itinerary better than I did and avoid torn shoes.
+That was the end of the trip, with onward flight the next morning. My shoes got damaged from all the walking I did. You can definitely plan your itinerary better than I did and avoid torn shoes.
