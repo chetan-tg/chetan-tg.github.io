@@ -1,7 +1,7 @@
 ---
 layout: defaults
 title: delhi-2023
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 Here is my Delhi travelogue and guide, based on my personal trip in July 2023.
@@ -88,7 +88,7 @@ What I couldn't cover during this trip: other old forts, Jantar Mantar, the Lotu
 You can get around by using the Metro or cabs like Uber. You can also use autorickshaws for getting around shorter distances (<5 km or <25 mins). Uber or an autorickshaw will cost you more upfront, but the time you save will make up for it. Though I didn’t use the hop-on-hop-off bus in Delhi, it seems like a great option for sightseeing.
 
 ### Food
-Delhi food is supposed to be world-famous, but during my stay, I found it difficult to find good places to eat. Apparently, only insiders know the real good places to eat in Delhi. To them, I say keep your secrets to yourselves. As a vegetarian in India, I didn’t bother looking for anything specific like Mughlai cuisine. Nevertheless, you can find some good recommendations on [Wikitravel](https://wikitravel.org/en/Delhi). <br>
+Delhi food is supposed to be world-famous, but during my stay, I found it difficult to find good places to eat. Apparently, only insiders know the real good places to eat in Delhi. To them, I say- keep your secrets to yourselves!. As a vegetarian in India, I didn’t bother looking for anything specific like Mughlai cuisine. Nevertheless, you can find some good recommendations on [Wikitravel](https://wikitravel.org/en/Delhi). <br>
 
 On the first day for lunch, I had rajma chawal at a random, unhygienic place I found on Chandni Chowk road close to the Red Fort. For dinner, I went to [Khan Market](https://en.wikipedia.org/wiki/Khan_Market), which is supposed to be an upscale shopping and dining hub. I had kulcha or paratha, or something I don’t remember anymore.
 
