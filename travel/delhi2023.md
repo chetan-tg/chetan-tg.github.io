@@ -124,7 +124,7 @@ I just went with the flow without a planned itinerary. What followed was this:
 **Day 1:**
 - From Aerocity Metro station to New Delhi Station by Metro (~25 mins) <br>
 - New Delhi Station to Red Fort by autorickshaw (~25 mins) <br>
-- Snacking and lunch at an unhygienic spot in Chandni Chowk <br>
+- Snacking and lunch in Chandni Chowk <br>
 - Walked around looking for mobile recharge shops for my UPI-related issue and failed miserably <br>
 - Walked to Jama Masjid <br>
 - Visited Jama Masjid (~30 mins) <br>
