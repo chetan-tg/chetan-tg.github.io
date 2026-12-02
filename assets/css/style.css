@@ -80,3 +80,12 @@ a {
 .text-center {
   text-align: center !important;
 }
+
+
+.post-content img,
+article img,
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
