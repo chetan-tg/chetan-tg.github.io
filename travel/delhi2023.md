@@ -162,7 +162,7 @@ I just went with the flow without a planned itinerary. What followed was this:
 - I decided to go to the Rashtrapati Bhavan Museum just so I could get a closer view of Rashtrapati Bhavan, and failed again.
 - Walked around heavily gated and guarded [10, Janpath](https://en.wikipedia.org/wiki/10,_Janpath) road. <br>
 - To Humayun's Tomb by autorickshaw (~20 mins) <br>
-- Visited Humayun's Tomb (~40 mins) <br> 
+- Visited Humayun's Tomb (~1hr) <br> 
 - Humayun's Tomb to Andhra Bhavan by Uber (~30 mins) <br>
 - Walked around the government buildings to get a glimpse of the Parliament building, and failed miserably again. <br>
 - Back at Andhra Bhavan for dinner <br>
