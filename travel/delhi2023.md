@@ -17,14 +17,14 @@ Domestic flights operate from Terminals T1 and T3. T1 is not easily reachable fr
 International flights usually arrive late at night. I arrived at midnight and took an Uber to get to my hotel. You can take the metro from the airport IF {you arrive during the operating hours of the metro && your hotel happens to be near a metro station}.
 
 ### Lodging
-I am not familiar with the accommodation in the main city of Delhi, so I chose to stay close to the airport. [South Delhi](https://en.wikipedia.org/wiki/South_Delhi_district) is also a good place to make your base for your stay in Delhi. Here are the main lessons I learned from my experience:
+I am not familiar with the accommodation in the main city of Delhi. I chose to stay close to the airport. [South Delhi](https://en.wikipedia.org/wiki/South_Delhi_district) is also a good place to make your base for your stay in Delhi. Here are the main take-away points from my experience:
 
-* The locality next to the airport called “Aerocity” is the modern business and hospitality district. It is recommended that you stay within Aerocity if you want to stay close to the airport. Hotels here can be quite expensive, though if you search carefully, you will find something in the mid-range. In 2024, I stayed at [Redfox by Lemon Tree](https://www.lemontreehotels.com/lemon-tree-hotel/delhi/hotels-aerocity-delhi). It was cheaper to book directly on their website than on third-party travel websites. It cost me around INR 5000-6000 for a night, and it was totally worth it.
-* A lot of budget hotels in the Mahipalpur neighborhood falsely tag themselves in the Aerocity area on Google Maps and travel websites. Do not fall for this. I didn’t know such scams existed before I visited Delhi. Cross-check the addresses of all your bookings so you avoid ending up in a shady neighborhood.
+* The locality next to the airport called “Aerocity” is the modern business and hospitality district. It is recommended that you stay within Aerocity if you want to stay close to the airport. Hotels here can be quite expensive, though if you search carefully, you will find something in the mid-range. In 2024, I stayed at [Redfox by Lemon Tree](https://www.lemontreehotels.com/lemon-tree-hotel/delhi/hotels-aerocity-delhi). It was cheaper to book directly on their website than on third-party travel websites. It cost me around INR 5000-6000 for a night, and it was bang for the buck.
+* A lot of budget hotels in the Mahipalpur neighborhood falsely tag themselves in the Aerocity area on Google Maps and travel websites. Do not fall for this. Cross-check the addresses of all your bookings so you avoid ending up in a shady neighborhood.
 * You can also find some good budget hotels to stay at, just make sure to read all the reviews for the place. A lot of budget hotels have fake ratings and reviews because the owners or receptionists at such places often ask guests to hand over their phones so they can rate their own hotels. Now you know why so many tourists feel like they are being scammed everywhere they go in India.
-* Another thing I have experienced only in northern Indian cities is this: the hotel makes no mention of prepayment for the reservation on booking websites, but later they start calling or messaging you to make a prepayment to confirm the reservation. I found it annoying. I have found accommodation to be a problem only in northern Indian cities and Mumbai; I never felt uneasy staying in southern cities (Pune, Bangalore, Hyderabad, etc.). 
+* Another thing I have experienced only in northern Indian cities is this: a lot of budget hotels make no mention of prepayment for the reservation on booking websites, but later they start calling or messaging you to make a prepayment to confirm the reservation. I found it annoying. I have found accommodation to be a problem only in northern Indian cities and Mumbai; I never felt uneasy staying in southern cities (Pune, Bangalore, Hyderabad, etc.). 
 {: style="text-align: justify;" }
-
+  
 ### Sightseeing
 
 #### 1. Red Fort
@@ -34,7 +34,7 @@ I am not familiar with the accommodation in the main city of Delhi, so I chose t
 *Preparations at the Red Fort for the Independence day celebration.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 ![Red Fort outside2](/delhi-2023/20230725_180714.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
-*Red Fort*{: style="display: block; text-align: center; font-size: 0.9em; ;" }
+*Ramparts at Lahori Gate of Red Fort from where the Prime Minister delivers his independence day speech.*{: style="display: block; text-align: center; font-size: 0.9em; ;" }
 
 ![Red Fort inside](/delhi-2023/20230725_174937.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Inside the Red Fort*{: style="display: block; text-align: center; font-size: 0.9em;;" }
@@ -77,7 +77,7 @@ Inscription at top of the gate- "To the dead of the Indian Armies who fell and a
 *India Gate with the glimpse of Rashtrapati Bhavan at distance*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 <br>
-What I couldn't cover during this trip: other old forts, Jantar Mantar, the Lotus temple, Akshardham Temple.
+What I couldn't cover during this trip: old fort, Jantar Mantar, Akshardham Temple, the Lotus temple.
 
 ### Getting Around
 
@@ -85,21 +85,25 @@ What I couldn't cover during this trip: other old forts, Jantar Mantar, the Lotu
 *Map*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 
-You can get around by using the Metro or cabs like Uber. You can also use autorickshaws for getting around shorter distances (<5 km or <25 mins). Uber or an autorickshaw will cost you more upfront, but the time you save will make up for it. Though I didn’t use the hop-on-hop-off bus in Delhi, it seems like a great option for sightseeing.
+You can get around by using the Metro, cabs like Uber or autorickshaw. I prefer using autorickshaws for getting around shorter distances (<5 km or <25 mins) and Uber for longer distances. Though I didn’t use the hop-on-hop-off bus in Delhi, it seems like a great option for sightseeing.
 
 ### Food
-Delhi food is supposed to be world-famous, but during my stay, I found it difficult to find good places to eat. Apparently, only insiders know the real good places to eat in Delhi. To them, I say- keep your secrets to yourselves!. As a vegetarian in India, I didn’t bother looking for anything specific like Mughlai cuisine. Nevertheless, you can find some good recommendations on [Wikitravel](https://wikitravel.org/en/Delhi). <br>
+Delhi food is supposed to be world-famous, but during my stay, I found it difficult to find good places to eat. Apparently, only insiders know the real good places to eat in Delhi. To them, I say- keep your secrets to yourselves.! As a vegetarian in India, I didn’t bother looking for anything specific like Mughlai cuisine. Nevertheless, you can find some good recommendations on [Wikitravel](https://wikitravel.org/en/Delhi). It gives you the addresses as well as explanatory notes. You can also find a list of recommendations by Abhijit Iyer Mitra on his [X account.](https://x.com/Iyervval/status/1696932169825005950)  <br>
 
-On the first day for lunch, I had rajma chawal at a random, unhygienic place I found on Chandni Chowk road close to the Red Fort. For dinner, I went to [Khan Market](https://en.wikipedia.org/wiki/Khan_Market), which is supposed to be an upscale shopping and dining hub. I had kulcha or paratha, or something I don’t remember anymore.
+On the first day for lunch, I had rajma chawal at a random, as unhygienic place as I could find on Chandni Chowk road close to the Red Fort. For dinner, I went to [Khan Market](https://en.wikipedia.org/wiki/Khan_Market), which is supposed to be an upscale shopping and dining hub. I had kulcha or paratha, or something I don’t remember anymore.
 
 On the second day, I went to [Connaught Place](https://en.wikipedia.org/wiki/Connaught_Place,_New_Delhi), which is supposed to be a famous shopping and nightlife center of Delhi. I had a [Rajasthani](https://en.wikipedia.org/wiki/Rajasthani_cuisine) thali, which was average.
 
 On the third morning, I was flaneuring around the houses and bungalows of the politicians in Lutyens’ Delhi. I found a little Karnataka eatery called “Mysore Cafe” quite close to the house of [Ghulam Nabi Azad](https://en.wikipedia.org/wiki/Ghulam_Nabi_Azad). I had [idli](https://en.wikipedia.org/wiki/Idli) [vada](https://en.wikipedia.org/wiki/Vada_(food)) as well as a paper [dosa](https://en.wikipedia.org/wiki/Dosa_(food)). For dinner, I went to [Andhra Bhavan](https://en.wikipedia.org/wiki/AP_Bhavan) Canteen for a nice Andhra meal. (Just to note, they have fixed serving hours.)
 
 ![Andhra meals](/delhi-2023/20230727_190752.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
-*Meals at Andhra Bhavan canteen*{: style="display: block; text-align: center; font-size: 0.9em; " }
+*Starting serving of meals at Andhra Bhavan canteen*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 Delhi is famous for street food as well, so you should check it out. I didn’t go out exploring the street food myself, but when I was visiting the Red Fort, Qutub Minar, or India Gate, I would have [chaat](https://en.wikipedia.org/wiki/Chaat) or some other snack that I could find around.
+
+![Delhi food map](/delhi-2023/DelhiFoodMap.png){: style="width: 80% !important; display: block; margin: 0 auto;" }
+*Food map based on Iyervval's [recommendations](https://x.com/Iyervval/status/1696932169825005950). I added Karnataka Food Centre.*{: style="display: block; text-align: center; font-size: 0.9em; " }
+
 
 ### Miscellaneous
 
@@ -116,7 +120,9 @@ Delhi is famous for street food as well, so you should check it out. I didn’t 
 
 * Traffic will be chaotic. You will notice strange things, like zebra crossings that start at and end directly into boundary walls.
 * Turn on all the safety features when you are using services like Uber, and use an AirTag or similar tracker if you can.
-* All common advices, like “be polite but firm,” hold true.
+* All generic safety advices hold true.
+
+
 ### Itinerary
 I just went with the flow without a planned itinerary. What followed was this:
 <br>
@@ -159,7 +165,7 @@ I just went with the flow without a planned itinerary. What followed was this:
 - Brunch at Mysore Cafe <br>
 - Uber to Rashtrapati Bhavan Museum (~10 mins) <br>
 - Visited Rashtrapati Bhavan Museum (~1.5 hrs) <br>
-- I decided to go to the Rashtrapati Bhavan Museum just so I could get a closer view of Rashtrapati Bhavan, and failed again.
+- I decided to go to the Rashtrapati Bhavan Museum just so I could get a closer view of Rashtrapati Bhavan, and failed again. Not really worth visiting.
 - Walked around heavily gated and guarded [10, Janpath](https://en.wikipedia.org/wiki/10,_Janpath) road. <br>
 - To Humayun's Tomb by autorickshaw (~20 mins) <br>
 - Visited Humayun's Tomb (~1hr) <br> 
@@ -169,14 +175,24 @@ I just went with the flow without a planned itinerary. What followed was this:
 - Andhra Bhavan to hotel by Uber <br>
 
 
+![Parliament](/delhi-2023/20230727_182129.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+*The closest I could get to the Parliament building.*{: style="display: block; text-align: center; font-size: 0.9em; " }
+
 ![Rashtrapati Bhavan](/delhi-2023/20230727_140517.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *The closest I could get to Rashtrapati Bhavan from the museum.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
-![Parliament](/delhi-2023/20230727_182129.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
-*The closest I could get to the Parliament building.*{: style="display: block; text-align: center; font-size: 0.9em; " }
+![Stone from moon](/delhi-2023/20230727_150715.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+*Stone from moon, presented to President V.V.Giri by the US ambassador in December 1969, kept at the Rashtrapati Bhavan museum.*{: style="display: block; text-align: center; font-size: 0.9em; " }
+
 
 <br>
 It is a shame that I spent so much time trying to get a close view of Rashtrapati Bhavan and Parliament without success. I get to take nice pictures of presidential/royal palaces and parliaments in so many countries, yet not in my own.
 <br>
 
 That was the end of the trip, with onward flight the next morning. My shoes got damaged from all the walking I did. You can definitely plan your itinerary better than I did and avoid torn shoes.
+
+
+### Relevant reading
+1. *Invaders and Infidels : From Sindh to Delhi: The 500-Year Journey of Islamic Invasions* by Sandeep Balakrishna. <br> This book is not a general history of Delhi, but the historical backdrop it provides sets the context for the site of Qutub Minar complex. 
+2. *Land of the Seven Rivers: A Brief History of India's Geography* by Sanjeev Sanyal. <br> This book is about entire Indian subcontinent, not just Delhi. But there are a lot interesting historical insights into Delhi throughout the book.
+ 
