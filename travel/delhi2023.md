@@ -4,7 +4,7 @@ title: delhi-2023
 last_modified_at: 2026-12-03
 ---
 
-Here is my Delhi travelogue and guide, based on my personal trip in July 2023.
+Here is my Delhi travelogue and solo travel guide, based on my personal trip in July 2023.
 
 ### Getting in
 International flights land at Terminal-3 of the Delhi airport. 
