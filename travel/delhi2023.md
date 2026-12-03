@@ -24,6 +24,9 @@ I am not familiar with the accommodation in the main city of Delhi. I chose to s
 * You can also find some good budget hotels to stay at, just make sure to read all the reviews for the place. A lot of budget hotels have fake ratings and reviews. Often the owners or receptionists at such places ask guests to hand over their phones so they can rate their own hotels. Now you know why so many tourists feel like they are being scammed everywhere they go in India.
 * Another thing I have experienced only in northern Indian cities is this: a lot of budget hotels make no mention of prepayment for the reservation on booking websites, but later they start calling or messaging you to make a prepayment to confirm the reservation. I found it annoying. I have found accommodation to be a problem only in northern Indian cities and Mumbai; I never felt uneasy staying in southern cities (Pune, Bangalore, Hyderabad, etc.). 
 {: style="text-align: justify;" }
+
+*end of rant*
+
   
 ### Sightseeing
 
