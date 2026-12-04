@@ -85,7 +85,7 @@ What I couldn't cover during this trip: old fort, Jantar Mantar, Akshardham Temp
 ### Getting Around
 
 ![Delhi Map](/delhi-2023/DelhiMap.png){: style="width: 95% !important; display: block; margin: 0 auto;" }
-*Map. (Places visited in marked in blue)*{: style="display: block; text-align: center; font-size: 0.9em; " }
+*Map. (Places visited are marked in blue)*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 
 You can get around by using the Metro, cabs like Uber or autorickshaw. I prefer using autorickshaws for getting around shorter distances (<5 km or <25 mins) and Uber for longer distances. Though I didn’t use the hop-on-hop-off bus in Delhi, it seems like a great option for sightseeing.
