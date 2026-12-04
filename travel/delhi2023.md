@@ -104,7 +104,7 @@ On the third morning, I was flaneuring around the houses and bungalows of the po
 
 Delhi is famous for street food as well, so you should check it out. I didn’t go out exploring the street food myself, but when I was visiting the Red Fort, Qutub Minar, or India Gate, I would have [chaat](https://en.wikipedia.org/wiki/Chaat) or some other snack that I could find around.
 
-![Delhi food map](/delhi-2023/DelhiFoodMap.png){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Delhi food map](/delhi-2023/DelhiFoodMap.png){: style="width: 95% !important; display: block; margin: 0 auto;" }
 *Food map based on Iyervval's [recommendations](https://x.com/Iyervval/status/1696932169825005950). I added Karnataka Food Centre.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 
