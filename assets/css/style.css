@@ -33,8 +33,8 @@ body {
 }
 
 .nav-links {
-  align-self: flex-end;   /* 👈 Aligns them to the right edge */
-  margin-top: 80px;       /* 👈 Pushes the menu exactly one space down */
+  display: flex-start;
+  margin-top: 16px;
 }
 
 .nav-links .nav-item {

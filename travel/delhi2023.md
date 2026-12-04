@@ -1,7 +1,7 @@
 ---
 layout: defaults
 title: delhi-2023
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 Here is my Delhi travelogue and solo travel guide, based on my personal trip in July 2023.
@@ -85,7 +85,7 @@ What I couldn't cover during this trip: old fort, Jantar Mantar, Akshardham Temp
 ### Getting Around
 
 ![Delhi Map](/delhi-2023/DelhiMap.png){: style="width: 95% !important; display: block; margin: 0 auto;" }
-*Map*{: style="display: block; text-align: center; font-size: 0.9em; " }
+*Map. (Places visited in marked in blue)*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 
 You can get around by using the Metro, cabs like Uber or autorickshaw. I prefer using autorickshaws for getting around shorter distances (<5 km or <25 mins) and Uber for longer distances. Though I didn’t use the hop-on-hop-off bus in Delhi, it seems like a great option for sightseeing.
@@ -133,7 +133,7 @@ I just went with the flow without a planned itinerary. What followed was this:
 **Day 1:**
 - From Aerocity Metro station to New Delhi Station by Metro (~25 mins) <br>
 - New Delhi Station to Red Fort by autorickshaw (~25 mins) <br>
-- Snacking and lunch in Chandni Chowk <br>
+- Lunch in Chandni Chowk, close to red fort <br>
 - Walked around looking for mobile recharge shops for my UPI-related issue and failed miserably <br>
 - Walked to Jama Masjid <br>
 - Visited Jama Masjid (~30 mins) <br>
@@ -153,8 +153,8 @@ I just went with the flow without a planned itinerary. What followed was this:
 - Walked back <br>
 - From New Delhi Station to Central Secretariat by Metro (~15 mins) <br>
 - Walked to India Gate (~15 mins) <br>
-- Explored (~1.5 hrs) <br> 
-- Central Secretariat to Qutub Minar by Metro, followed by walking for half an hour along an isolated stretch of road (I should have just gotten an autorickshaw or Uber) <br>
+- Exploration, walked past heavily gated and guarded [10, Janpath](https://en.wikipedia.org/wiki/10,_Janpath) road. (~1.5 hrs) <br> 
+- Central Secretariat to Qutub Minar by Metro, followed by walking for half an hour along an isolated stretch of road (I should have just gotten an autorickshaw) <br>
 - Qutub Minar complex (~2 hrs) <br>
 - Qutub Minar to Connaught Place by autorickshaw (~30 mins) <br>
 - Dinner at Connaught Place <br>
@@ -169,7 +169,6 @@ I just went with the flow without a planned itinerary. What followed was this:
 - Uber to Rashtrapati Bhavan Museum (~10 mins) <br>
 - Visited Rashtrapati Bhavan Museum (~1.5 hrs) <br>
 - I decided to go to the Rashtrapati Bhavan Museum just so I could get a closer view of Rashtrapati Bhavan, and failed again. Not really worth visiting.
-- Walked around heavily gated and guarded [10, Janpath](https://en.wikipedia.org/wiki/10,_Janpath) road. <br>
 - To Humayun's Tomb by autorickshaw (~20 mins) <br>
 - Visited Humayun's Tomb (~1hr) <br> 
 - Humayun's Tomb to Andhra Bhavan by Uber (~30 mins) <br>
