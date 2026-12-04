@@ -22,8 +22,8 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6c7e5879-2f9e-45df-ad86-100fb33a7af8" name="Default Changelist" comment="minor edits to delhi travel page">
-      <change beforePath="$PROJECT_DIR$/_layouts/defaults.html" beforeDir="false" afterPath="$PROJECT_DIR$/_layouts/defaults.html" afterDir="false" />
+    <list default="true" id="6c7e5879-2f9e-45df-ad86-100fb33a7af8" name="Default Changelist" comment="minor edit to layouts">
+      <change beforePath="$PROJECT_DIR$/travel/delhi2023.md" beforeDir="false" afterPath="$PROJECT_DIR$/travel/delhi2023.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,61 +54,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.005898186720374" />
-      <entry key="MS500" value="1.7573240493141937" />
-      <entry key="S2" value="4.973919444372929" />
-      <entry key="S5" value="7.383127143014198" />
-      <entry key="S10" value="8.693913948005417" />
-      <entry key="S30" value="10.034978573200577" />
-      <entry key="S60" value="10.61052115190565" />
-      <entry key="M2" value="11.187199371950413" />
-      <entry key="M5" value="15.086504808842975" />
-      <entry key="M10" value="24.73106842260587" />
-      <entry key="M15" value="32.967918239646465" />
-      <entry key="M30" value="56.68191620653872" />
-      <entry key="H1" value="148.49490616489567" />
-      <entry key="H2" value="485.18890244788827" />
-      <entry key="H4" value="1241.8645814472745" />
-      <entry key="D1" value="3769.982301901431" />
-      <entry key="W1" value="4761.082694365249" />
+      <entry key="MS100" value="1.0110198461974016" />
+      <entry key="MS500" value="1.741719253756445" />
+      <entry key="S2" value="3.7424642528171175" />
+      <entry key="S5" value="4.884643526992381" />
+      <entry key="S10" value="5.398089576068581" />
+      <entry key="S30" value="5.788677289507019" />
+      <entry key="S60" value="5.9345884075085555" />
+      <entry key="M2" value="6.647818163452269" />
+      <entry key="M5" value="10.962309904902007" />
+      <entry key="M10" value="20.203812811586758" />
+      <entry key="M15" value="28.783268832378234" />
+      <entry key="M30" value="53.12402414985606" />
+      <entry key="H1" value="141.40083717466945" />
+      <entry key="H2" value="469.30587745972423" />
+      <entry key="H4" value="1219.5368780921979" />
+      <entry key="D1" value="3761.511699755505" />
+      <entry key="W1" value="4764.467704361485" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.2002538602710538E-158" />
-      <entry key="S5" value="7.966281734341587E-64" />
-      <entry key="S10" value="4.1578783675041696E-32" />
-      <entry key="S30" value="8.728915560903229E-11" />
-      <entry key="S60" value="2.5314292635951938E-5" />
-      <entry key="M2" value="0.015254780236440536" />
-      <entry key="M5" value="0.7396658731924987" />
-      <entry key="M10" value="2.715267861671051" />
-      <entry key="M15" value="4.191665637274047" />
-      <entry key="M30" value="6.473157203937131" />
-      <entry key="H1" value="8.045252972677508" />
-      <entry key="H2" value="8.976164790639073" />
-      <entry key="H4" value="9.62866175296991" />
-      <entry key="D1" value="12.232733423407083" />
-      <entry key="W1" value="13.68785710971473" />
+      <entry key="S2" value="8.459606178009658E-231" />
+      <entry key="S5" value="1.0977071050654133E-92" />
+      <entry key="S10" value="1.5434308882047383E-46" />
+      <entry key="S30" value="1.3515499308738601E-15" />
+      <entry key="S60" value="9.960971498086518E-8" />
+      <entry key="M2" value="9.569161979637875E-4" />
+      <entry key="M5" value="0.24435586189417985" />
+      <entry key="M10" value="1.5606527047896335" />
+      <entry key="M15" value="2.8976706756679387" />
+      <entry key="M30" value="5.382045325644429" />
+      <entry key="H1" value="7.335932098361353" />
+      <entry key="H2" value="8.571337900128777" />
+      <entry key="H4" value="9.409029499544925" />
+      <entry key="D1" value="12.185779861912279" />
+      <entry key="W1" value="13.68033918483914" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9648786614908159" />
-      <entry key="MS500" value="1.740119126577715" />
-      <entry key="S2" value="4.961176600576606" />
-      <entry key="S5" value="7.375748534238799" />
-      <entry key="S10" value="8.689562958408464" />
-      <entry key="S30" value="10.033257214674295" />
-      <entry key="S60" value="10.609609099110633" />
-      <entry key="M2" value="11.201124348810781" />
-      <entry key="M5" value="15.811402454754877" />
-      <entry key="M10" value="27.420198371948775" />
-      <entry key="M15" value="37.13290598339147" />
-      <entry key="M30" value="63.1345454641698" />
-      <entry key="H1" value="156.5271634857934" />
-      <entry key="H2" value="494.1572833396519" />
-      <entry key="H4" value="1251.4883664825236" />
-      <entry key="D1" value="3782.2134609095624" />
-      <entry key="W1" value="4774.770272049864" />
+      <entry key="MS100" value="0.9502317334549361" />
+      <entry key="MS500" value="1.7241837450083382" />
+      <entry key="S2" value="3.7338039770546723" />
+      <entry key="S5" value="4.880136291718937" />
+      <entry key="S10" value="5.3955979723581535" />
+      <entry key="S30" value="5.787786046832059" />
+      <entry key="S60" value="5.934131081262952" />
+      <entry key="M2" value="6.648462718298433" />
+      <entry key="M5" value="11.201694856921375" />
+      <entry key="M10" value="21.74939612073069" />
+      <entry key="M15" value="31.66246648815852" />
+      <entry key="M30" value="58.4889863148702" />
+      <entry key="H1" value="148.72491170161385" />
+      <entry key="H2" value="477.8697786661995" />
+      <entry key="H4" value="1228.9411401879474" />
+      <entry key="D1" value="3773.6959109244085" />
+      <entry key="W1" value="4778.147764228855" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -476,14 +476,6 @@
       <option name="project" value="LOCAL" />
       <updated>1614023988693</updated>
     </task>
-    <task id="LOCAL-00069" summary="minor edits to delhi travel page">
-      <option name="closed" value="true" />
-      <created>1796330842572</created>
-      <option name="number" value="00069" />
-      <option name="presentableId" value="LOCAL-00069" />
-      <option name="project" value="LOCAL" />
-      <updated>1796330842572</updated>
-    </task>
     <task id="LOCAL-00070" summary="minor edits to delhi travel page">
       <option name="closed" value="true" />
       <created>1796331907897</created>
@@ -540,7 +532,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796414772121</updated>
     </task>
-    <option name="localTasksCounter" value="77" />
+    <task id="LOCAL-00077" summary="minor edit to layouts">
+      <option name="closed" value="true" />
+      <created>1796415243378</created>
+      <option name="number" value="00077" />
+      <option name="presentableId" value="LOCAL-00077" />
+      <option name="project" value="LOCAL" />
+      <updated>1796415243378</updated>
+    </task>
+    <option name="localTasksCounter" value="78" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -561,7 +561,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="resource added" />
     <MESSAGE value="cleanup" />
     <MESSAGE value="bookmarks added" />
     <MESSAGE value="resources updated" />
@@ -586,6 +585,7 @@
     <MESSAGE value="navigation fixed for mobile" />
     <MESSAGE value="navigation fixed" />
     <MESSAGE value="minor edits to delhi travel page" />
-    <option name="LAST_COMMIT_MESSAGE" value="minor edits to delhi travel page" />
+    <MESSAGE value="minor edit to layouts" />
+    <option name="LAST_COMMIT_MESSAGE" value="minor edit to layouts" />
   </component>
 </project>

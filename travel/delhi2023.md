@@ -124,6 +124,7 @@ Delhi is famous for street food as well, so you should check it out. I didn’t 
 * Traffic will be chaotic. You will notice strange things, like zebra crossings that start at and end directly into boundary walls.
 * Turn on all the safety features when you are using services like Uber, and use an AirTag or similar tracker if you can.
 * All generic safety advices hold true.
+{: style="text-align: justify;" }
 
 
 ### Itinerary
@@ -144,6 +145,7 @@ I just went with the flow without a planned itinerary. What followed was this:
 - There is a famous book store in Khan market. I didn't have time to visit it.
 - Khan Market to Aerocity by Metro <br>
 - Walked back to hotel <br>
+{: style="text-align: justify;" }
 
 <br>
 
@@ -159,6 +161,7 @@ I just went with the flow without a planned itinerary. What followed was this:
 - Qutub Minar to Connaught Place by autorickshaw (~30 mins) <br>
 - Dinner at Connaught Place <br>
 - Connaught Place to Aerocity by Metro <br>
+{: style="text-align: justify;" }
 
 <br>
 
@@ -175,6 +178,7 @@ I just went with the flow without a planned itinerary. What followed was this:
 - Walked around the government buildings to get a glimpse of the Parliament building, and failed miserably again. <br>
 - Back at Andhra Bhavan for dinner <br>
 - Andhra Bhavan to hotel by Uber <br>
+{: style="text-align: justify;" }
 
 
 ![Parliament](/delhi-2023/20230727_182129.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
@@ -197,4 +201,5 @@ That was the end of the trip, with onward flight the next morning. My shoes got 
 ### Relevant reading
 1. *Invaders and Infidels : From Sindh to Delhi: The 500-Year Journey of Islamic Invasions* by Sandeep Balakrishna. <br> This book is not a general history of Delhi, but the historical backdrop it provides sets the context for the site of Qutub Minar complex. 
 2. *Land of the Seven Rivers: A Brief History of India's Geography* by Sanjeev Sanyal. <br> This book is about entire Indian subcontinent, not just Delhi. But there are a lot interesting historical insights into Delhi throughout the book.
+{: style="text-align: justify;" }
  
