@@ -1,7 +1,7 @@
 ---
 layout: defaults
 title: delhi-2023
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 ## Delhi Travelogue (July 2023)
