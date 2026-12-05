@@ -94,7 +94,7 @@ What I couldn't cover during this trip: old fort, Jantar Mantar, Akshardham Temp
 You can get around by using the Metro, cabs like Uber or autorickshaw. I prefer using autorickshaws for getting around shorter distances (<5 km or <25 mins) and Uber for longer distances. Though I didn’t use the hop-on-hop-off bus in Delhi, it seems like a great option for sightseeing.
 
 ### Food
-Delhi food is supposed to be world-famous, but during my stay, I found it difficult to find good places to eat. Apparently, only insiders know the real good places to eat in Delhi. To them, I say- keep your secrets to yourselves.! As a vegetarian in India, I didn’t bother looking for anything specific like Mughlai cuisine. Nevertheless, you can find some good recommendations on [Wikitravel](https://wikitravel.org/en/Delhi). It gives you the addresses as well as explanatory notes. You can also find a list of recommendations by [@Iyervval on his X account.](https://x.com/Iyervval/status/1696932169825005950). Since I can't personally vouch for these recommendations, I suggest you do thorough background checks yourself (google reviews, street view etc). Some of these "insider" places may not be worth detours when you are short on time. <br>
+Delhi food is supposed to be world-famous, but during my stay, I found it difficult to find good places to eat. Apparently, only insiders know the real good places to eat in Delhi. To them, I say- keep your secrets to yourselves.! As a vegetarian in India, I didn’t bother looking for anything specific like Mughlai cuisine. Nevertheless, you can find some good recommendations on [Wikitravel](https://wikitravel.org/en/Delhi). It gives you the addresses as well as explanatory notes. You can also find a list of recommendations by [@Iyervval on his X account](https://x.com/Iyervval/status/1696932169825005950). Since I can't personally vouch for these recommendations, I suggest you do thorough background checks yourself (google reviews, street view etc). Some of these "insider" places may not be worth detours when you are short on time. <br>
 
 On the first day for lunch, I had rajma chawal at a random, as unhygienic a place as I could find on Chandni Chowk road close to the Red Fort. For dinner, I went to [Khan Market](https://en.wikipedia.org/wiki/Khan_Market), which is supposed to be an upscale shopping and dining hub. I had kulcha or paratha, or something I don’t remember anymore.
 
@@ -202,7 +202,8 @@ That was the end of the trip, with onward flight the next morning. My shoes got 
 
 
 ### Relevant reading
+Not for reference, just two books I've read that I can relate to Delhi
 1. *Invaders and Infidels : From Sindh to Delhi: The 500-Year Journey of Islamic Invasions* by Sandeep Balakrishna. <br> This book is not a general history of Delhi, but the historical backdrop it provides sets the context for the site of Qutub Minar complex. 
 2. *Land of the Seven Rivers: A Brief History of India's Geography* by Sanjeev Sanyal. <br> This book is about entire Indian subcontinent, not just Delhi. But there are a lot interesting historical insights into Delhi throughout the book.
 {: style="text-align: justify;" }
- 
+   
