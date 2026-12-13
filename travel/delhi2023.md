@@ -1,7 +1,7 @@
 ---
 layout: defaults
 title: delhi-2023
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 ## Delhi Travelogue (July 2023)
@@ -94,7 +94,13 @@ What I couldn't cover during this trip: old fort, Jantar Mantar, Akshardham Temp
 You can get around by using the Metro, cabs like Uber or autorickshaw. I prefer using autorickshaws for getting around shorter distances (<5 km or <25 mins) and Uber for longer distances. Though I didn’t use the hop-on-hop-off bus in Delhi, it seems like a great option for sightseeing.
 
 ### Food
-Delhi food is supposed to be world-famous, but during my stay, I found it difficult to find good places to eat. Apparently, only insiders know the real good places to eat in Delhi. To them, I say- keep your secrets to yourselves.! As a vegetarian in India, I didn’t bother looking for anything specific like Mughlai cuisine. Nevertheless, you can find some good recommendations on [Wikitravel](https://wikitravel.org/en/Delhi). It gives you the addresses as well as explanatory notes. You can also find a list of recommendations by [@Iyervval on his X account](https://x.com/Iyervval/status/1696932169825005950). Since I can't personally vouch for these recommendations, I suggest you do thorough background checks yourself (google reviews, street view etc). Some of these "insider" places may not be worth detours when you are short on time. <br>
+Delhi food is supposed to be world-famous, but during my stay, I found it difficult to find good places to eat. Apparently, only insiders know the real good places to eat in Delhi. To them, I say- keep your secrets to yourselves.! As a vegetarian in India, I didn’t bother looking for anything specific like Mughlai cuisine. Nevertheless, you can find some good recommendations on [Wikitravel](https://wikitravel.org/en/Delhi). It gives you the addresses as well as explanatory notes.
+
+You can also find a list of recommendations by [@Iyervval on his X account](https://x.com/Iyervval/status/1696932169825005950). It may be a bit outdated by now, as I see few places on the list are permanently closed. Since I can't personally vouch for these recommendations, I suggest you do thorough background checks yourself (google reviews, street view etc). Some of these "insider" places may not be worth detours when you are short on time. <br>
+
+![Delhi food map](/delhi-2023/DelhiFoodMap.png){: style="width: 95% !important; display: block; margin: 0 auto;" }
+*Food map based on Iyervval's [recommendations](https://x.com/Iyervval/status/1696932169825005950). I added Karnataka Food Centre.*{: style="display: block; text-align: center; font-size: 0.9em; " }
+
 
 On the first day for lunch, I had rajma chawal at a random, as unhygienic a place as I could find on Chandni Chowk road close to the Red Fort. For dinner, I went to [Khan Market](https://en.wikipedia.org/wiki/Khan_Market), which is supposed to be an upscale shopping and dining hub. I had kulcha or paratha, or something I don’t remember anymore.
 
@@ -107,8 +113,7 @@ On the third morning, I was flaneuring around the houses and bungalows of the po
 
 Delhi is famous for street food as well, so you should check it out. I didn’t go out exploring the street food myself, but when I was visiting the Red Fort, Qutub Minar, or India Gate, I would have [chaat](https://en.wikipedia.org/wiki/Chaat) or some other snack that I could find around.
 
-![Delhi food map](/delhi-2023/DelhiFoodMap.png){: style="width: 95% !important; display: block; margin: 0 auto;" }
-*Food map based on Iyervval's [recommendations](https://x.com/Iyervval/status/1696932169825005950). I added Karnataka Food Centre.*{: style="display: block; text-align: center; font-size: 0.9em; " }
+
 
 
 ### Miscellaneous
@@ -125,7 +130,7 @@ Delhi is famous for street food as well, so you should check it out. I didn’t 
 *Visibility outside Delhi Airport on a December morning in 2025.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 * Traffic will be chaotic. You will notice strange things, like zebra crossings that start at and end directly into boundary walls.
-* Turn on all the safety features when you are using services like Uber, and use an AirTag or similar tracker if you can.
+* Turn on all the safety features when you are using services like Uber, and use an AirTag or similar tracker (if you're a female traveler).
 * All generic safety advices hold true.
 {: style="text-align: justify;" }
 
@@ -207,3 +212,6 @@ Not for reference, just two books I've read that I can relate to Delhi
 2. *Land of the Seven Rivers: A Brief History of India's Geography* by Sanjeev Sanyal. <br> This book is about entire Indian subcontinent, not just Delhi. But there are a lot interesting historical insights into Delhi throughout the book.
 {: style="text-align: justify;" }
    
+<br>
+
+*written: Dec-2026*
