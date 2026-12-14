@@ -23,9 +23,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6c7e5879-2f9e-45df-ad86-100fb33a7af8" name="Default Changelist" comment="minor edit to delhi travel page">
+      <change afterPath="$PROJECT_DIR$/robots.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_site/travel/delhi2023.html" beforeDir="false" afterPath="$PROJECT_DIR$/_site/travel/delhi2023.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/travel/delhi2023.md" beforeDir="false" afterPath="$PROJECT_DIR$/travel/delhi2023.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_layouts/defaults.html" beforeDir="false" afterPath="$PROJECT_DIR$/_layouts/defaults.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -478,14 +478,6 @@
       <option name="project" value="LOCAL" />
       <updated>1614023988693</updated>
     </task>
-    <task id="LOCAL-00082" summary="minor edit to delhi travel page">
-      <option name="closed" value="true" />
-      <created>1796420078786</created>
-      <option name="number" value="00082" />
-      <option name="presentableId" value="LOCAL-00082" />
-      <option name="project" value="LOCAL" />
-      <updated>1796420078786</updated>
-    </task>
     <task id="LOCAL-00083" summary="minor edit to delhi travel page">
       <option name="closed" value="true" />
       <created>1796420392527</created>
@@ -542,7 +534,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796490503297</updated>
     </task>
-    <option name="localTasksCounter" value="90" />
+    <task id="LOCAL-00090" summary="minor edit to delhi travel page">
+      <option name="closed" value="true" />
+      <created>1797174498481</created>
+      <option name="number" value="00090" />
+      <option name="presentableId" value="LOCAL-00090" />
+      <option name="project" value="LOCAL" />
+      <updated>1797174498481</updated>
+    </task>
+    <option name="localTasksCounter" value="91" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
