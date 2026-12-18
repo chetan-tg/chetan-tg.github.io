@@ -159,7 +159,7 @@ I just went with the flow without a planned itinerary. What followed was this:
 
 **Day 2:**
 - From Aerocity Metro station to New Delhi Station by Metro (~25 mins) <br>
-- Long walk from New Delhi Station to some godforsaken area north while looking for a coin shop address I found online. I later found out that it was the [notorious red-light district](https://en.wikipedia.org/wiki/Garstin_Bastion_Road,_New_Delhi) of Delhi. <br>
+- Long walk from New Delhi Station to some godforsaken area north while looking for a coin shop address I found online. I later found out that it was the [notorious GB road](https://en.wikipedia.org/wiki/Garstin_Bastion_Road,_New_Delhi) of Delhi. <br>
 - Walked back <br>
 - From New Delhi Station to Central Secretariat by Metro (~15 mins) <br>
 - Walked to India Gate (~15 mins) <br>
