@@ -12,7 +12,7 @@ These are my notes and photos from a trip to Delhi in July 2023. Feel free to us
 ### Getting in
 International flights land at Terminal-3 of the Delhi airport. 
 
-![Delhi airport T3](/delhi-2023/20230725_000458.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Delhi airport T3]({{ site.media_url }}/delhi-2023/20230725_000458.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *You will notice the '[hasta mudras](https://en.wikipedia.org/wiki/List_of_mudras_(dance))' (hand gestures) extending from the wall over the immigration counters.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 Domestic flights operate from Terminals T1 and T3. T1 is not easily reachable from T3 if you need to change terminals for your onward flight. Taking the shuttle bus service is the natural choice in this case (it is free for arriving passengers with an onward flight ticket).
@@ -36,40 +36,40 @@ I am not familiar with the accommodation in the main city of Delhi. I chose to s
 #### 1. Red Fort
 [Built in 1648 by Mughal Emperor Shah Jahan] <br>
 
-![Red Fort outside1](/delhi-2023/20230725_141505.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Red Fort outside1]({{ site.media_url }}/delhi-2023/20230725_141505.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Preparations at the Red Fort for the Independence day celebration.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
-![Red Fort outside2](/delhi-2023/20230725_180714.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Red Fort outside2]({{ site.media_url }}/delhi-2023/20230725_180714.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Ramparts at Lahori Gate of Red Fort from where the Prime Minister delivers his independence day speech.*{: style="display: block; text-align: center; font-size: 0.9em; ;" }
 
-![Red Fort inside](/delhi-2023/20230725_174937.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Red Fort inside]({{ site.media_url }}/delhi-2023/20230725_174937.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Inside the Red Fort*{: style="display: block; text-align: center; font-size: 0.9em;;" }
 
 #### 2. Jama Masjid
 [Built in 1656 by Mughal Emperor Shah Jahan] <br>
 This is a 15–20 minute walking distance from the Red Fort.
 
-![Jama Masjid](/delhi-2023/20230725_150821.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Jama Masjid]({{ site.media_url }}/delhi-2023/20230725_150821.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Jama Masjid*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
-![Jama Masjid front photo1](/delhi-2023/20230725_142941.jpg){: style="width: 40% !important; display: inline-block; margin: 0 auto; " }
-![Jama Masjid front photo2](/delhi-2023/20230725_143713.jpg){: style="width: 40% !important;display: inline-block; margin: 0 auto; " }
+![Jama Masjid front photo1]({{ site.media_url }}/delhi-2023/20230725_142941.jpg){: style="width: 40% !important; display: inline-block; margin: 0 auto; " }
+![Jama Masjid front photo2]({{ site.media_url }}/delhi-2023/20230725_143713.jpg){: style="width: 40% !important;display: inline-block; margin: 0 auto; " }
 {: style="text-align: center;" }
 *Entrance steps of Jama Masjid. You can get a glimpse of Red Fort from here.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 #### 3. Humayun's Tomb
 [Built in 1558] <br>
 
-![Humayun's Tomb](/delhi-2023/20230727_165730.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Humayun's Tomb]({{ site.media_url }}/delhi-2023/20230727_165730.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Humayun's Tomb*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 #### 4. Qutub Minar complex
 This was the highlight of the trip for me. The Qutub Minar complex is in South Delhi, which is considered the posh part of Delhi. I spent about two hours in the Qutub Minar complex on the second day of my visit. Luckily, I went in the evening and there was a light show after sunset.
 
-![Qutub Minar](/delhi-2023/20230726_191931.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Qutub Minar]({{ site.media_url }}/delhi-2023/20230726_191931.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *The famous rust-resistant Iron Pillar of Mehrauli (built- 5th century) with the Qutub Minar (built- 1199-1220) in the background.*{: style="display: block; text-align: center; font-size: 0.9em;"}
 
-![Quwwat ul Islam Mosque](/delhi-2023/20230726_192204.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Quwwat ul Islam Mosque]({{ site.media_url }}/delhi-2023/20230726_192204.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Remains of the Hindu temple over which the Quwwat ul Islam mosque was built in 1193.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 
@@ -79,7 +79,7 @@ This was the highlight of the trip for me. The Qutub Minar complex is in South D
 Inscription at top of the gate- "To the dead of the Indian Armies who fell and are honoured in France and Flanders, Mesopotamia and Persia, East Africa, Gallipoli and elsewhere in the Near and Far East and in Sacred Memory also of those whose names are here recorded and who fell in India on the North West Frontier and during the Third Afghan War."
 
 
-![India Gate](/delhi-2023/20230726_163335.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![India Gate]({{ site.media_url }}/delhi-2023/20230726_163335.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *India Gate with the glimpse of Rashtrapati Bhavan at distance*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 <br>
@@ -87,7 +87,7 @@ What I couldn't cover during this trip: old fort, Jantar Mantar, Akshardham Temp
 
 ### Getting Around
 
-![Delhi Map](/delhi-2023/DelhiMap.png){: style="width: 95% !important; display: block; margin: 0 auto;" }
+![Delhi Map]({{ site.media_url }}/delhi-2023/DelhiMap.png){: style="width: 95% !important; display: block; margin: 0 auto;" }
 *Map. (Places visited are marked in blue)*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 
@@ -98,7 +98,7 @@ Delhi food is supposed to be world-famous, but during my stay, I found it diffic
 
 You can also find a list of recommendations by [@Iyervval on his X account](https://x.com/Iyervval/status/1696932169825005950). It may be a bit outdated by now, as I see few places on the list are permanently closed. Since I can't personally vouch for these recommendations, I suggest you do thorough background checks yourself (google reviews, street view etc). Some of these "insider" places may not be worth detours when you are short on time. <br>
 
-![Delhi food map](/delhi-2023/DelhiFoodMap.png){: style="width: 95% !important; display: block; margin: 0 auto;" }
+![Delhi food map]({{ site.media_url }}/delhi-2023/DelhiFoodMap.png){: style="width: 95% !important; display: block; margin: 0 auto;" }
 *Food map based on Iyervval's [recommendations](https://x.com/Iyervval/status/1696932169825005950). I added Karnataka Food Centre.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 
@@ -108,7 +108,7 @@ On the second day, I went to [Connaught Place](https://en.wikipedia.org/wiki/Con
 
 On the third morning, I was flaneuring around the houses and bungalows of the politicians in Lutyens’ Delhi. I found a little Karnataka eatery called “Mysore Cafe” quite close to the house of [Ghulam Nabi Azad](https://en.wikipedia.org/wiki/Ghulam_Nabi_Azad). I had [idli](https://en.wikipedia.org/wiki/Idli) [vada](https://en.wikipedia.org/wiki/Vada_(food)) as well as a paper [dosa](https://en.wikipedia.org/wiki/Dosa_(food)). For dinner, I went to [Andhra Bhavan](https://en.wikipedia.org/wiki/AP_Bhavan) Canteen for a nice Andhra meal. (Just to note, they have fixed serving hours.)
 
-![Andhra meals](/delhi-2023/20230727_190752.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Andhra meals]({{ site.media_url }}/delhi-2023/20230727_190752.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Starting serving of meals at Andhra Bhavan canteen*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 Delhi is famous for street food as well, so you should check it out. I didn’t go out exploring the street food myself, but when I was visiting the Red Fort, Qutub Minar, or India Gate, I would have [chaat](https://en.wikipedia.org/wiki/Chaat) or some other snack that I could find around.
@@ -126,7 +126,7 @@ Delhi is famous for street food as well, so you should check it out. I didn’t 
 * Delhi has bad air quality during the winter, so expect smog and low visibility if you are visiting during this period. My visit was in July, and luckily there wasn’t any rain. I didn’t mind the heat and humidity either.
 {: style="text-align: justify;" }
 
-![Visibility in December](/delhi-2023/20251219_074346.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Visibility in December]({{ site.media_url }}/delhi-2023/20251219_074346.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Visibility outside Delhi Airport on a December morning in 2025.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 * Traffic will be chaotic. You will notice strange things, like zebra crossings that start at and end directly into boundary walls.
@@ -189,13 +189,13 @@ I just went with the flow without a planned itinerary. What followed was this:
 {: style="text-align: justify;" }
 
 
-![Parliament](/delhi-2023/20230727_182129.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Parliament]({{ site.media_url }}/delhi-2023/20230727_182129.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *The closest I could get to the Parliament building.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
-![Rashtrapati Bhavan](/delhi-2023/20230727_140517.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Rashtrapati Bhavan]({{ site.media_url }}/delhi-2023/20230727_140517.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *The closest I could get to Rashtrapati Bhavan from the museum.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
-![Stone from moon](/delhi-2023/20230727_150715.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
+![Stone from moon]({{ site.media_url }}/delhi-2023/20230727_150715.jpg){: style="width: 80% !important; display: block; margin: 0 auto;" }
 *Stone from moon, presented to President V.V.Giri by the US ambassador in December 1969, kept at the Rashtrapati Bhavan museum.*{: style="display: block; text-align: center; font-size: 0.9em; " }
 
 

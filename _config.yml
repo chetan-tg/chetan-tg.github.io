@@ -5,3 +5,4 @@ baseurl: ""
 
 # Tell Jekyll to use basic markdown rendering
 markdown: kramdown
+media_url: "https://pub-97c77944100f40d497324e3860971d17.r2.dev"
