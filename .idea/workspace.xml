@@ -22,12 +22,7 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6c7e5879-2f9e-45df-ad86-100fb33a7af8" name="Default Changelist" comment="clean up">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_site/assets/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/_site/assets/css/style.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_site/interesses/boa2014.html" beforeDir="false" afterPath="$PROJECT_DIR$/_site/interesses/boa2014.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/interesses/boa2014.md" beforeDir="false" afterPath="$PROJECT_DIR$/interesses/boa2014.md" afterDir="false" />
-    </list>
+    <list default="true" id="6c7e5879-2f9e-45df-ad86-100fb33a7af8" name="Default Changelist" comment="photos added to boa-2014 page.." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -57,61 +52,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000225366364943" />
-      <entry key="MS500" value="1.1721313955133494" />
-      <entry key="S2" value="2.0820411410559116" />
-      <entry key="S5" value="2.729822217944083" />
-      <entry key="S10" value="3.1836688868268572" />
-      <entry key="S30" value="3.9576605939899165" />
-      <entry key="S60" value="6.059846609069309" />
-      <entry key="M2" value="11.823520978550702" />
-      <entry key="M5" value="23.547506030439937" />
-      <entry key="M10" value="33.95602055449203" />
-      <entry key="M15" value="40.95631133506172" />
-      <entry key="M30" value="59.522025814099656" />
-      <entry key="H1" value="95.33472273877305" />
-      <entry key="H2" value="146.98746322281025" />
-      <entry key="H4" value="212.03732901403447" />
-      <entry key="D1" value="2036.1504828205436" />
-      <entry key="W1" value="4643.863733058529" />
+      <entry key="MS100" value="1.0000000136342757" />
+      <entry key="MS500" value="1.0594223386519905" />
+      <entry key="S2" value="3.122443714552928" />
+      <entry key="S5" value="6.260560170523964" />
+      <entry key="S10" value="8.402960794786432" />
+      <entry key="S30" value="10.844608573595144" />
+      <entry key="S60" value="12.914475878371046" />
+      <entry key="M2" value="17.797296216266066" />
+      <entry key="M5" value="30.143210666653587" />
+      <entry key="M10" value="42.09340559138838" />
+      <entry key="M15" value="49.97959722149566" />
+      <entry key="M30" value="69.59234957422171" />
+      <entry key="H1" value="105.98002928189905" />
+      <entry key="H2" value="158.1701917291633" />
+      <entry key="H4" value="223.72626492671628" />
+      <entry key="D1" value="2047.058839830284" />
+      <entry key="W1" value="4656.182199940165" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="2.3272998173360695E-180" />
-      <entry key="S30" value="1.325208191771285E-60" />
-      <entry key="S60" value="1.1511768724967005E-30" />
-      <entry key="M2" value="1.072929108793633E-15" />
-      <entry key="M5" value="1.028557111295534E-6" />
-      <entry key="M10" value="0.001014178047137452" />
-      <entry key="M15" value="0.01009429835789495" />
-      <entry key="M30" value="0.10047038547699004" />
-      <entry key="H1" value="0.3169706835141649" />
-      <entry key="H2" value="0.5636751565469451" />
-      <entry key="H4" value="0.8337511840330205" />
-      <entry key="D1" value="6.49702135166488" />
-      <entry key="W1" value="13.217732245194961" />
+      <entry key="S10" value="3.257509665028419E-184" />
+      <entry key="S30" value="6.880635803692739E-62" />
+      <entry key="S60" value="2.623096605863524E-31" />
+      <entry key="M2" value="5.121617523657462E-16" />
+      <entry key="M5" value="7.651786733448804E-7" />
+      <entry key="M10" value="8.747449190163282E-4" />
+      <entry key="M15" value="0.009146486247137705" />
+      <entry key="M30" value="0.09563726390449348" />
+      <entry key="H1" value="0.3092527950607141" />
+      <entry key="H2" value="0.5567704310320049" />
+      <entry key="H4" value="0.8286289417863252" />
+      <entry key="D1" value="6.4903517303263" />
+      <entry key="W1" value="13.215792981155602" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9202091198811476" />
-      <entry key="MS500" value="1.1539711744647119" />
-      <entry key="S2" value="2.0752514274217218" />
-      <entry key="S5" value="2.7263855422422973" />
-      <entry key="S10" value="3.1816623966120594" />
-      <entry key="S30" value="3.9568087598739594" />
-      <entry key="S60" value="6.05910824984087" />
-      <entry key="M2" value="11.822687981554212" />
-      <entry key="M5" value="23.546396074954792" />
-      <entry key="M10" value="33.95559750555283" />
-      <entry key="M15" value="40.964940661974424" />
-      <entry key="M30" value="59.621192596478075" />
-      <entry key="H1" value="95.65063850938186" />
-      <entry key="H2" value="147.55035099547672" />
-      <entry key="H4" value="212.87050793097697" />
-      <entry key="D1" value="2042.6466618440124" />
-      <entry key="W1" value="4657.081195349042" />
+      <entry key="MS100" value="0.946057659804474" />
+      <entry key="MS500" value="1.0478907553183954" />
+      <entry key="S2" value="3.1138198019590586" />
+      <entry key="S5" value="6.2528570315702945" />
+      <entry key="S10" value="8.397463383703757" />
+      <entry key="S30" value="10.84210141595364" />
+      <entry key="S60" value="12.912948322305274" />
+      <entry key="M2" value="17.796175863644923" />
+      <entry key="M5" value="30.142083023163536" />
+      <entry key="M10" value="42.09288733220033" />
+      <entry key="M15" value="49.98731348099455" />
+      <entry key="M30" value="69.68669425260278" />
+      <entry key="H1" value="106.28822693089926" />
+      <entry key="H2" value="158.7261714433721" />
+      <entry key="H4" value="224.55431862358148" />
+      <entry key="D1" value="2053.5483490142055" />
+      <entry key="W1" value="4669.3977228515305" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -481,14 +476,6 @@
       <option name="project" value="LOCAL" />
       <updated>1614023988693</updated>
     </task>
-    <task id="LOCAL-00092" summary="robots.txt added">
-      <option name="closed" value="true" />
-      <created>1797604418187</created>
-      <option name="number" value="00092" />
-      <option name="presentableId" value="LOCAL-00092" />
-      <option name="project" value="LOCAL" />
-      <updated>1797604418188</updated>
-    </task>
     <task id="LOCAL-00093" summary="robots.txt added">
       <option name="closed" value="true" />
       <created>1797615641735</created>
@@ -545,7 +532,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798650437975</updated>
     </task>
-    <option name="localTasksCounter" value="100" />
+    <task id="LOCAL-00100" summary="photos added to boa-2014 page..">
+      <option name="closed" value="true" />
+      <created>1798656098772</created>
+      <option name="number" value="00100" />
+      <option name="presentableId" value="LOCAL-00100" />
+      <option name="project" value="LOCAL" />
+      <updated>1798656098773</updated>
+    </task>
+    <option name="localTasksCounter" value="101" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -566,7 +561,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="css update" />
     <MESSAGE value="bookmarks updated" />
     <MESSAGE value="basquin added" />
     <MESSAGE value="edit platform" />
@@ -591,6 +585,7 @@
     <MESSAGE value="ajanta 2015 added" />
     <MESSAGE value="{{ site.media_url }} added to link to cloudfare r2" />
     <MESSAGE value="clean up" />
-    <option name="LAST_COMMIT_MESSAGE" value="clean up" />
+    <MESSAGE value="photos added to boa-2014 page.." />
+    <option name="LAST_COMMIT_MESSAGE" value="photos added to boa-2014 page.." />
   </component>
 </project>
