@@ -22,14 +22,555 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6c7e5879-2f9e-45df-ad86-100fb33a7af8" name="Default Changelist" comment="ajanta 2015 added">
+    <list default="true" id="6c7e5879-2f9e-45df-ad86-100fb33a7af8" name="Default Changelist" comment="{{ site.media_url }} added to link to cloudfare r2">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_config.yml" beforeDir="false" afterPath="$PROJECT_DIR$/_config.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_site/assets/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/_site/assets/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_layouts/defaults.html" beforeDir="false" afterPath="$PROJECT_DIR$/_layouts/defaults.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/Basquin.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/Manual_Durability.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/01-new.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/02-name.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/04-newevent.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/06-transoln.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/07-strength.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/08-select.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/09-criterion.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/10-meanstress.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/11-cyclic.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/12-axis.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/13-axissearch.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/14-elementface.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/15-datacontrol.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/16-solveoption.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/17-solveop.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/18-solve.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/19-solve2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/20-solved.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/cyclic_stress_strain_models.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/eq_gerber_method.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/eq_goodman_method.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/eq_morrow_method.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NXDurability/eq_soderberg_method.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/NX_durMaterial.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/eval_history.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/plot1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/result_life.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/result_stress.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/stress_history.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/fatigue/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/hobbies/boa2014.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/hobbies/lastfm_journal_1.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/_site/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/ARCS-chetan.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/FPDT/1-s2.0-S0043164815002033-gr1_lrg.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/FPDT/56835043.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/FPDT/Dual-clutch_transmission.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/FPDT/ETR.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/FPDT/FPDT.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/FPDT/dual-clutch-transmission-13.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/FPDT/frictioncharacter.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/FPDT/jquery.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/FPDT/sncurve.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/PGS.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/Thesis_ppt.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/resources.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/mynotes/resources.htmldisabled" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/01_platform.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/02_platform_i.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/03_platform_mesh.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/04_SOL101.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/07_lanczos.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/08_newprocess.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/09_excitation.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/10_excitation_3Hz.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/Modes.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/Response_function_v3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/Stat_VMS_v3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/rep_platform_FEA.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/project_platf/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0086.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0089.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0091.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0092.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0100.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0106.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0107.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0108.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0110.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0112.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0114.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0116.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0121.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0126.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0129.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0134.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0140.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0143.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0144.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0147.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0149.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0152.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0156.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0160.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0162.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0165.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0166.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0168.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0170.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0174.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0179.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0186.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0188.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0189.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0190.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0195.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0201.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0203.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0205.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0217.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0219.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/DSC_0222.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/ajanta-2015/aurangabad.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/_site/travel/ajanta2015.html" beforeDir="false" afterPath="$PROJECT_DIR$/_site/travel/ajanta2015.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230725_000458.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230725_141505.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230725_142941.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230725_143713.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230725_150821.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230725_174937.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230725_180714.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230726_162302.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230726_163335.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230726_191931.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230726_191944.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230726_192204.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230726_195551.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230727_131623.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230727_140517.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230727_150715.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230727_165730.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230727_182129.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230727_190752.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20230728_100410.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/20251219_074346.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/DelhiFoodMap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/travel/delhi-2023/DelhiMap.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/_site/travel/delhi2023.html" beforeDir="false" afterPath="$PROJECT_DIR$/_site/travel/delhi2023.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/travel/ajanta2015.md" beforeDir="false" afterPath="$PROJECT_DIR$/travel/ajanta2015.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/travel/delhi2023.md" beforeDir="false" afterPath="$PROJECT_DIR$/travel/delhi2023.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/Basquin.html" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/Basquin.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/Manual_Durability.html" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/Manual_Durability.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/01-new.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/01-new.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/02-name.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/02-name.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/04-newevent.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/04-newevent.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/06-transoln.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/06-transoln.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/07-strength.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/07-strength.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/08-select.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/08-select.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/09-criterion.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/09-criterion.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/10-meanstress.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/10-meanstress.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/11-cyclic.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/11-cyclic.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/12-axis.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/12-axis.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/13-axissearch.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/13-axissearch.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/14-elementface.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/14-elementface.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/15-datacontrol.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/15-datacontrol.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/16-solveoption.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/16-solveoption.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/17-solveop.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/17-solveop.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/18-solve.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/18-solve.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/19-solve2.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/19-solve2.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/20-solved.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/20-solved.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/cyclic_stress_strain_models.gif" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/cyclic_stress_strain_models.gif" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/eq_gerber_method.gif" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/eq_gerber_method.gif" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/eq_goodman_method.gif" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/eq_goodman_method.gif" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/eq_morrow_method.gif" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/eq_morrow_method.gif" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NXDurability/eq_soderberg_method.gif" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/eq_soderberg_method.gif" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/NX_durMaterial.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/NX_durMaterial.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/eval_history.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/eval_history.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/plot1.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/plot1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/result_life.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/result_life.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/result_stress.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/result_stress.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/stress_history.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/stress_history.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fatigue/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/fatigue/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hobbies/boa2014.md" beforeDir="false" afterPath="$PROJECT_DIR$/interesses/boa2014.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hobbies/lastfm_journal_1.md" beforeDir="false" afterPath="$PROJECT_DIR$/interesses/lastfm_journal_1.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/ARCS-chetan.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/ARCS-chetan.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/FPDT/1-s2.0-S0043164815002033-gr1_lrg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/FPDT/1-s2.0-S0043164815002033-gr1_lrg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/FPDT/56835043.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/FPDT/56835043.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/FPDT/Dual-clutch_transmission.svg" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/FPDT/Dual-clutch_transmission.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/FPDT/ETR.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/FPDT/ETR.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/FPDT/FPDT.html" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/FPDT/FPDT.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/FPDT/dual-clutch-transmission-13.gif" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/FPDT/dual-clutch-transmission-13.gif" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/FPDT/frictioncharacter.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/FPDT/frictioncharacter.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/FPDT/jquery.js" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/FPDT/jquery.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/FPDT/sncurve.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/FPDT/sncurve.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/PGS.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/PGS.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/Thesis_ppt.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/Thesis_ppt.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/resources.htmldisabled" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/resources.htmldisabled" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mynotes/resources.md" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/bronnen.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/01_platform.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/01_platform.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/02_platform_i.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/02_platform_i.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/03_platform_mesh.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/03_platform_mesh.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/04_SOL101.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/04_SOL101.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/07_lanczos.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/07_lanczos.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/08_newprocess.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/08_newprocess.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/09_excitation.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/09_excitation.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/10_excitation_3Hz.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/10_excitation_3Hz.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/Modes.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/Modes.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/Response_function_v3.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/Response_function_v3.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/Stat_VMS_v3.png" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/Stat_VMS_v3.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/rep_platform_FEA.html" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/rep_platform_FEA.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_platf/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/bronnen/project_platf/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0086.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0089.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0091.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0092.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0100.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0106.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0107.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0108.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0110.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0112.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0114.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0116.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0121.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0126.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0129.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0134.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0140.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0143.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0144.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0147.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0149.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0152.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0156.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0160.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0162.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0165.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0166.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0168.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0170.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0174.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0179.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0186.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0188.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0189.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0190.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0195.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0201.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0203.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0205.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0217.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0219.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/DSC_0222.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0088.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0090.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0093.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0094.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0095.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0096.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0097.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0098.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0099.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0101.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0102.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0103.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0104.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0105.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0109.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0111.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0113.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0115.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0117.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0118.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0119.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0120.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0122.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0123.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0124.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0127.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0128.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0130.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0131.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0132.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0135.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0136.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0137.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0138.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0139.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0141.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0142.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0145.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0148.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0150.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0151.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0153.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0154.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0155.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0157.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0158.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0159.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0161.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0163.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0164.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0167.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0169.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0171.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0172.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0173.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0175.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0176.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0177.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0178.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0180.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0182.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0183.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0184.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0185.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0187.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0191.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0192.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0193.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0194.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0196.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0198.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0199.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0200.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0202.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0204.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0206.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0207.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0208.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0209.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0210.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0211.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0212.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0213.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0214.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0215.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0216.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0218.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0220.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0221.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0223.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0224.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0225.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0226.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0227.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ajanta_dump/DSC_0228.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/aurangabad.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0229.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0230.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0231.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0232.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0233.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0234.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0235.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0236.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0237.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0238.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0239.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0240.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0241.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0242.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0243.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0244.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0245.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0246.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0247.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0248.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0249.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0250.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0251.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0252.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0253.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0254.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0255.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0256.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0257.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0258.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0259.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0260.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0261.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0262.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0263.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0264.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0265.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0266.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0267.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0268.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0269.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0270.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0271.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0272.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0273.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0274.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0275.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0276.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0277.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0278.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0279.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0280.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0281.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0282.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0283.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0284.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0285.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0286.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0287.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0288.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0289.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0290.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0291.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0292.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0293.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0294.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0295.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0296.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0298.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0299.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0300.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0301.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0302.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0303.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0304.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0305.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0306.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0307.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0308.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0309.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0310.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0311.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0312.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0313.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0314.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0315.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0316.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0317.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0318.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0319.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0320.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0321.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0322.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0323.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0324.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0326.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0327.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0328.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0329.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0330.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0331.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0332.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0333.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0334.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0335.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0336.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0337.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0338.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0339.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0340.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0341.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0342.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0343.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0344.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0345.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0346.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0347.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0348.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0349.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0350.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0351.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0352.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0353.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0354.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0355.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0356.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0357.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0358.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0359.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0360.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0361.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0362.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0363.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0364.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0365.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0366.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0367.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0368.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0369.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0370.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0371.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0372.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0373.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0374.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0375.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0376.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0377.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0378.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0379.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0380.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0381.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0382.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0383.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0384.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0385.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0386.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0387.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0388.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0389.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0391.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0392.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0393.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0394.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0395.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0396.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0397.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0398.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0399.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0400.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0401.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0402.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0403.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0404.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0405.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0406.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0407.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0408.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0409.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0410.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0411.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0412.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0413.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0414.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0416.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0417.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0418.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0419.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0420.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0422.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0423.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0426.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/DSC_0427.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/MOV_0036.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/ajanta-2015/ellora_dump/MOV_0181.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230725_000458.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230725_141505.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230725_142941.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230725_143713.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230725_150821.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230725_174937.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230725_180714.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230726_162302.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230726_163335.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230726_191931.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230726_191944.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230726_192204.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230726_195551.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230727_131623.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230727_140517.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230727_150715.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230727_165730.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230727_182129.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230727_190752.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20230728_100410.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/20251219_074346.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/DelhiFoodMap.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/travel/delhi-2023/DelhiMap.png" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,61 +601,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0011053376746242" />
-      <entry key="MS500" value="1.3672368683568887" />
-      <entry key="S2" value="2.707758746740609" />
-      <entry key="S5" value="3.746834222707905" />
-      <entry key="S10" value="4.294035901699804" />
-      <entry key="S30" value="4.744027983449544" />
-      <entry key="S60" value="4.869221395120984" />
-      <entry key="M2" value="4.942733888075822" />
-      <entry key="M5" value="6.1569976823876" />
-      <entry key="M10" value="12.290421062216142" />
-      <entry key="M15" value="19.941627316672466" />
-      <entry key="M30" value="43.57436172998014" />
-      <entry key="H1" value="80.92930725568068" />
-      <entry key="H2" value="125.53134158623821" />
-      <entry key="H4" value="181.16011985669732" />
-      <entry key="D1" value="2030.971740714773" />
-      <entry key="W1" value="4601.758346121246" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000001769721947" />
+      <entry key="S10" value="1.0004655323844227" />
+      <entry key="S30" value="1.2317263785014987" />
+      <entry key="S60" value="2.519848958504322" />
+      <entry key="M2" value="5.049448109941954" />
+      <entry key="M5" value="8.436373844053499" />
+      <entry key="M10" value="11.358487913692839" />
+      <entry key="M15" value="15.22198890830983" />
+      <entry key="M30" value="32.221510015682696" />
+      <entry key="H1" value="67.73309562899723" />
+      <entry key="H2" value="116.3288871363419" />
+      <entry key="H4" value="177.20681828940178" />
+      <entry key="D1" value="2012.1767739186096" />
+      <entry key="W1" value="4603.727949849463" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="7.864651305716516E-156" />
-      <entry key="S10" value="2.8043985639913097E-78" />
-      <entry key="S30" value="1.4101974077664206E-26" />
-      <entry key="S60" value="1.187517329459415E-13" />
-      <entry key="M2" value="3.4460373321532895E-7" />
-      <entry key="M5" value="0.002599728475846976" />
-      <entry key="M10" value="0.05098753255303673" />
-      <entry key="M15" value="0.1375020998175764" />
-      <entry key="M30" value="0.3708127557374163" />
-      <entry key="H1" value="0.6089440547166821" />
-      <entry key="H2" value="0.7812824040454592" />
-      <entry key="H4" value="0.9815807624451752" />
-      <entry key="D1" value="6.676198227375325" />
-      <entry key="W1" value="13.26920174115751" />
+      <entry key="S5" value="1.9585495386144834E-270" />
+      <entry key="S10" value="1.3994818822030122E-135" />
+      <entry key="S30" value="1.1185509220417061E-45" />
+      <entry key="S60" value="3.344474431120242E-23" />
+      <entry key="M2" value="5.783143116956591E-12" />
+      <entry key="M5" value="3.1979051323683266E-5" />
+      <entry key="M10" value="0.005655002327469311" />
+      <entry key="M15" value="0.031741091620616876" />
+      <entry key="M30" value="0.17816029754301874" />
+      <entry key="H1" value="0.42209045060226463" />
+      <entry key="H2" value="0.6504622683563176" />
+      <entry key="H4" value="0.895639154461873" />
+      <entry key="D1" value="6.575019753969456" />
+      <entry key="W1" value="13.240285364227342" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.953698308814941" />
-      <entry key="MS500" value="1.354530093367744" />
-      <entry key="S2" value="2.7015756025641355" />
-      <entry key="S5" value="3.7433603392646" />
-      <entry key="S10" value="4.292029887931563" />
-      <entry key="S30" value="4.743284930215232" />
-      <entry key="S60" value="4.868839480140588" />
-      <entry key="M2" value="4.942539977464094" />
-      <entry key="M5" value="6.159463785472385" />
-      <entry key="M10" value="12.341045427901816" />
-      <entry key="M15" value="20.07856436017102" />
-      <entry key="M30" value="43.94442886761663" />
-      <entry key="H1" value="81.53755635341632" />
-      <entry key="H2" value="126.31207291746075" />
-      <entry key="H4" value="182.14127037119476" />
-      <entry key="D1" value="2037.647110610471" />
-      <entry key="W1" value="4615.027282096655" />
+      <entry key="MS100" value="7.6600449283128E-9" />
+      <entry key="MS500" value="0.023814762974058896" />
+      <entry key="S2" value="0.39283625833379016" />
+      <entry key="S5" value="0.6881525728043528" />
+      <entry key="S10" value="0.8300147991520058" />
+      <entry key="S30" value="1.1712669588780773" />
+      <entry key="S60" value="2.488932579041159" />
+      <entry key="M2" value="5.033649815655432" />
+      <entry key="M5" value="8.429938609254837" />
+      <entry key="M10" value="11.360835866696316" />
+      <entry key="M15" value="15.251413214802787" />
+      <entry key="M30" value="32.39821438530743" />
+      <entry key="H1" value="68.15415434303327" />
+      <entry key="H2" value="116.97861528973793" />
+      <entry key="H4" value="178.10192713186402" />
+      <entry key="D1" value="2018.7509549279778" />
+      <entry key="W1" value="4616.967966745927" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -126,37 +667,37 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "JavaScript Debug.Manual_Durability.html.executor": "Run",
-    "JavaScript Debug.Optimize.html.executor": "Run",
-    "JavaScript Debug.defaults.html.executor": "Run",
-    "JavaScript Debug.index.html.executor": "Run",
-    "JavaScript Debug.rep_platform_FEA.html.executor": "Run",
-    "JavaScript Debug.resources.html.executor": "Run",
-    "JavaScript Debug.work.html.executor": "Run",
-    "KEY_CHAT_IN_TOOLWINDOW": "false",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/home/ctg/DATA/pyprojects/homepage",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "com.intellij.platform.ide.impl.presentationAssistant.PresentationAssistantConfigurable",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.Manual_Durability.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.Optimize.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.defaults.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.rep_platform_FEA.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.resources.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.work.html.executor&quot;: &quot;Run&quot;,
+    &quot;KEY_CHAT_IN_TOOLWINDOW&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/ctg/DATA/pyprojects/homepage&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.platform.ide.impl.presentationAssistant.PresentationAssistantConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/mynotes" />
@@ -164,6 +705,7 @@
       <recent name="C:\Users\u0104388\PycharmProjects\mysite\project_platf" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/bronnen" />
       <recent name="$PROJECT_DIR$/travel" />
       <recent name="C:\Users\u0104388\PycharmProjects\mysite\mynotes\FPDT" />
       <recent name="C:\Users\u0104388\PycharmProjects\mysite\mynotes" />
@@ -483,14 +1025,6 @@
       <option name="project" value="LOCAL" />
       <updated>1614023988693</updated>
     </task>
-    <task id="LOCAL-00089" summary="minor edit to delhi travel page">
-      <option name="closed" value="true" />
-      <created>1796490503297</created>
-      <option name="number" value="00089" />
-      <option name="presentableId" value="LOCAL-00089" />
-      <option name="project" value="LOCAL" />
-      <updated>1796490503297</updated>
-    </task>
     <task id="LOCAL-00090" summary="minor edit to delhi travel page">
       <option name="closed" value="true" />
       <created>1797174498481</created>
@@ -547,7 +1081,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797708268219</updated>
     </task>
-    <option name="localTasksCounter" value="97" />
+    <task id="LOCAL-00097" summary="{{ site.media_url }} added to link to cloudfare r2">
+      <option name="closed" value="true" />
+      <created>1797709993954</created>
+      <option name="number" value="00097" />
+      <option name="presentableId" value="LOCAL-00097" />
+      <option name="project" value="LOCAL" />
+      <updated>1797709993954</updated>
+    </task>
+    <option name="localTasksCounter" value="98" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -568,7 +1110,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="project FEA platform added" />
     <MESSAGE value="css update" />
     <MESSAGE value="bookmarks updated" />
     <MESSAGE value="basquin added" />
@@ -593,6 +1134,7 @@
     <MESSAGE value="robots.txt added" />
     <MESSAGE value="hobbies added" />
     <MESSAGE value="ajanta 2015 added" />
-    <option name="LAST_COMMIT_MESSAGE" value="ajanta 2015 added" />
+    <MESSAGE value="{{ site.media_url }} added to link to cloudfare r2" />
+    <option name="LAST_COMMIT_MESSAGE" value="{{ site.media_url }} added to link to cloudfare r2" />
   </component>
 </project>
