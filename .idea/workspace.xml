@@ -23,63 +23,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6c7e5879-2f9e-45df-ad86-100fb33a7af8" name="Default Changelist" comment="clean up">
-      <change afterPath="$PROJECT_DIR$/bronnen/ARCS-chetan.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/FPDT/1-s2.0-S0043164815002033-gr1_lrg.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/FPDT/56835043.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/FPDT/Dual-clutch_transmission.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/FPDT/ETR.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/FPDT/FPDT.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/FPDT/dual-clutch-transmission-13.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/FPDT/frictioncharacter.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/FPDT/jquery.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/FPDT/sncurve.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/PGS.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/Thesis_ppt.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/Manual_Durability.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/01-new.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/02-name.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/04-newevent.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/06-transoln.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/07-strength.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/08-select.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/09-criterion.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/10-meanstress.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/11-cyclic.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/12-axis.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/13-axissearch.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/14-elementface.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/15-datacontrol.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/16-solveoption.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/17-solveop.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/18-solve.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/19-solve2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/20-solved.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/cyclic_stress_strain_models.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/eq_gerber_method.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/eq_goodman_method.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/eq_morrow_method.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NXDurability/eq_soderberg_method.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/NX_durMaterial.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/eval_history.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/plot1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/result_life.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/result_stress.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/stress_history.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/fatigue/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/01_platform.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/02_platform_i.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/03_platform_mesh.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/04_SOL101.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/07_lanczos.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/08_newprocess.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/09_excitation.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/10_excitation_3Hz.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/Modes.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/Response_function_v3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/Stat_VMS_v3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/rep_platform_FEA.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/project_platf/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/bronnen/resources.htmldisabled" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/assets/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/_site/assets/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_site/interesses/boa2014.html" beforeDir="false" afterPath="$PROJECT_DIR$/_site/interesses/boa2014.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/interesses/boa2014.md" beforeDir="false" afterPath="$PROJECT_DIR$/interesses/boa2014.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -110,61 +57,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1777840238068449" />
-      <entry key="MS500" value="2.0456821776446397" />
-      <entry key="S2" value="2.680504264308632" />
-      <entry key="S5" value="2.863724798479063" />
-      <entry key="S10" value="2.937913049024664" />
-      <entry key="S30" value="3.1730324923839337" />
-      <entry key="S60" value="3.4396562561463773" />
-      <entry key="M2" value="3.9461879491424767" />
-      <entry key="M5" value="6.52389844235084" />
-      <entry key="M10" value="10.318308199623873" />
-      <entry key="M15" value="14.328153908061056" />
-      <entry key="M30" value="30.582858955315814" />
-      <entry key="H1" value="65.53950837119179" />
-      <entry key="H2" value="114.88823770237322" />
-      <entry key="H4" value="177.01517110867056" />
-      <entry key="D1" value="2008.1708293810261" />
-      <entry key="W1" value="4605.106858033093" />
+      <entry key="MS100" value="1.0000225366364943" />
+      <entry key="MS500" value="1.1721313955133494" />
+      <entry key="S2" value="2.0820411410559116" />
+      <entry key="S5" value="2.729822217944083" />
+      <entry key="S10" value="3.1836688868268572" />
+      <entry key="S30" value="3.9576605939899165" />
+      <entry key="S60" value="6.059846609069309" />
+      <entry key="M2" value="11.823520978550702" />
+      <entry key="M5" value="23.547506030439937" />
+      <entry key="M10" value="33.95602055449203" />
+      <entry key="M15" value="40.95631133506172" />
+      <entry key="M30" value="59.522025814099656" />
+      <entry key="H1" value="95.33472273877305" />
+      <entry key="H2" value="146.98746322281025" />
+      <entry key="H4" value="212.03732901403447" />
+      <entry key="D1" value="2036.1504828205436" />
+      <entry key="W1" value="4643.863733058529" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="2.3745077521185807E-300" />
-      <entry key="S10" value="1.54094378616437E-150" />
-      <entry key="S30" value="1.155036207872585E-50" />
-      <entry key="S60" value="1.0747261083050814E-25" />
-      <entry key="M2" value="3.2783015546241023E-13" />
-      <entry key="M5" value="1.0145175397865765E-5" />
-      <entry key="M10" value="0.0031851491955426177" />
-      <entry key="M15" value="0.021648103383300643" />
-      <entry key="M30" value="0.14713294458856147" />
-      <entry key="H1" value="0.38357917913072864" />
-      <entry key="H2" value="0.6200787646345205" />
-      <entry key="H4" value="0.8744710691785172" />
-      <entry key="D1" value="6.5488612785046545" />
-      <entry key="W1" value="13.232747360213038" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="2.3272998173360695E-180" />
+      <entry key="S30" value="1.325208191771285E-60" />
+      <entry key="S60" value="1.1511768724967005E-30" />
+      <entry key="M2" value="1.072929108793633E-15" />
+      <entry key="M5" value="1.028557111295534E-6" />
+      <entry key="M10" value="0.001014178047137452" />
+      <entry key="M15" value="0.01009429835789495" />
+      <entry key="M30" value="0.10047038547699004" />
+      <entry key="H1" value="0.3169706835141649" />
+      <entry key="H2" value="0.5636751565469451" />
+      <entry key="H4" value="0.8337511840330205" />
+      <entry key="D1" value="6.49702135166488" />
+      <entry key="W1" value="13.217732245194961" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0828697479021068" />
-      <entry key="MS500" value="2.0018286869169017" />
-      <entry key="S2" value="2.665705370987184" />
-      <entry key="S5" value="2.8573745980783314" />
-      <entry key="S10" value="2.934173676050915" />
-      <entry key="S30" value="3.1675969387097354" />
-      <entry key="S60" value="3.4340891117190413" />
-      <entry key="M2" value="3.9413143850132415" />
-      <entry key="M5" value="6.519853286312156" />
-      <entry key="M10" value="10.318548082004137" />
-      <entry key="M15" value="14.34748123426527" />
-      <entry key="M30" value="30.72840944861787" />
-      <entry key="H1" value="65.92195742406516" />
-      <entry key="H2" value="115.50751975301671" />
-      <entry key="H4" value="177.88907579684758" />
-      <entry key="D1" value="2014.7188471294169" />
-      <entry key="W1" value="4618.3393359175025" />
+      <entry key="MS100" value="0.9202091198811476" />
+      <entry key="MS500" value="1.1539711744647119" />
+      <entry key="S2" value="2.0752514274217218" />
+      <entry key="S5" value="2.7263855422422973" />
+      <entry key="S10" value="3.1816623966120594" />
+      <entry key="S30" value="3.9568087598739594" />
+      <entry key="S60" value="6.05910824984087" />
+      <entry key="M2" value="11.822687981554212" />
+      <entry key="M5" value="23.546396074954792" />
+      <entry key="M10" value="33.95559750555283" />
+      <entry key="M15" value="40.964940661974424" />
+      <entry key="M30" value="59.621192596478075" />
+      <entry key="H1" value="95.65063850938186" />
+      <entry key="H2" value="147.55035099547672" />
+      <entry key="H4" value="212.87050793097697" />
+      <entry key="D1" value="2042.6466618440124" />
+      <entry key="W1" value="4657.081195349042" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -534,14 +481,6 @@
       <option name="project" value="LOCAL" />
       <updated>1614023988693</updated>
     </task>
-    <task id="LOCAL-00091" summary="robots.txt added">
-      <option name="closed" value="true" />
-      <created>1797283712389</created>
-      <option name="number" value="00091" />
-      <option name="presentableId" value="LOCAL-00091" />
-      <option name="project" value="LOCAL" />
-      <updated>1797283712390</updated>
-    </task>
     <task id="LOCAL-00092" summary="robots.txt added">
       <option name="closed" value="true" />
       <created>1797604418187</created>
@@ -598,7 +537,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798649881136</updated>
     </task>
-    <option name="localTasksCounter" value="99" />
+    <task id="LOCAL-00099" summary="clean up">
+      <option name="closed" value="true" />
+      <created>1798650437975</created>
+      <option name="number" value="00099" />
+      <option name="presentableId" value="LOCAL-00099" />
+      <option name="project" value="LOCAL" />
+      <updated>1798650437975</updated>
+    </task>
+    <option name="localTasksCounter" value="100" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
