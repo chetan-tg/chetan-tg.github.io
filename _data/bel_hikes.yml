@@ -10,13 +10,13 @@
       caption: Eiserbachsee
 
 
-- name: De Westhoek
+- name: Natuurreservaat De Westhoek
   region: West Vlaanderen
   location: De Panne
   dates:
     - 2020-10-25
   distance:
-  notes: 1st hike- Natuurreservaat De Westhoek
+  notes:
   photos:
     - url: /bel-hikes/18170455681026624.jpg
       caption: Picture of sand dunes I took before the phone battery died.
@@ -152,16 +152,20 @@
       caption: Chateau de Thieusies
 
 
-- name: Belseelse Bossen
+- name: Sinaai
   region: East Flanders
   location: Sinaai
   dates:
     - 2022-11-05
+    - 2026-03-07
   distance: 12km
-  notes: Sinaai to Sint-Niklaas
+  notes: 1st hike- Belseelse Bossen from Sinaai to Sint-Niklaas (12km); 2nd hike- 16km loop from Sinaai.
   photos:
     - url: /bel-hikes/17966057149965303.jpg
       caption: Memorial to the Korean War in Romain De Vidtspark in Sint-Niklaas.
+    - url: /bel-hikes/17899784079400523.webp
+      caption: Keyserhof
+
 
 
 - name: Bois de la Provision and Geraardsbergen
@@ -213,7 +217,7 @@
 
 - name: Trooz to Chaudfontaine
   region: Liege
-  location: Chaudfontaine
+  location: Trooz
   dates:
     - 2023-06-24
   distance: 12km
@@ -303,19 +307,207 @@
   notes: Ryckel to Borgloon; Path follows ancient roman highway.
   photos:
     - url: /bel-hikes/17868786600061413.webp
-      caption:
 
 
-- name:
-  region:
-  location:
+- name: Kanne Caves
+  region: Liege
+  location: Vise
   dates:
-    - 2023-11-13
+    - 2024-03-03
+  distance: 22km loop
+  notes:
+  photos:
+    - url: /bel-hikes/18256979659169362.webp
+      caption: Vise
+    - url: /bel-hikes/18008666837360920.webp
+      caption: Eben-Emael
+    - url: /bel-hikes/17997109031529804.webp
+      caption: Kanne caves
+    - url: /bel-hikes/18036785884761893.webp
+
+
+- name: Castles of Veves and Walzin
+  region: Namur
+  location: Dinant
+  dates:
+    - 2024-05-01
+  distance: 16km
+  notes: From Gendron-Celles to Dinant
+  photos:
+    - url: /bel-hikes/18048732478647745.webp
+      caption: Aiguilles de chaleux
+
+
+- name: Fondry des Chiens
+  region: Namur
+  location: Couvin
+  dates:
+    - 2024-06-08
+  distance: 21km loop
+  notes:
+  photos:
+    - url: /bel-hikes/17856042720190916.webp
+      caption: Fondry des Chiens
+
+
+- name: Citadelle de Namur
+  region: Namur
+  location: Namur
+  dates:
+    - 2024-10-13
+  distance: 15km loop
+  notes: Citadelle de Namur + Fort de Malonne
+  photos:
+    - url: /bel-hikes/18021134438571869.webp
+      caption: La Panorama
+
+
+- name: Oude Kale Vallei
+  region: East Flanders
+  location: Vinderhoute
+  dates:
+    - 2024-12-08
+  distance: 11km
+  notes:
+  photos:
+    - url: /bel-hikes/18051983624299988.webp
+
+
+- name: Donkmeer
+  region: East Flanders
+  location: Berlare
+  dates:
+    - 2025-02-02
   distance:
   notes:
   photos:
-    - url: /bel-hikes/-.jpg
-      caption:
+    - url: /bel-hikes/18029746454307426.webp
+
+
+- name: Rocher du hat
+  region: Luxembourg (BE)
+  location:
+  dates:
+    - 2025-06-13
+  distance:
+  notes:
+  photos:
+    - url: /bel-hikes/18095085691614293.webp
+      caption: Rocher du hat
+    - url: /bel-hikes/18097274047573635.webp
+      caption: Rochehaut
+
+- name: Arduinbos
+  region: East Flanders
+  location: Geraardsbergen
+  dates:
+    - 2025-01-24
+  distance: 14km loop
+  notes:
+  photos:
+    - url: /bel-hikes/18093985915764467.webp
+      caption: Overboelare airfield
+
+
+- name: Charleroi Black Loop
+  region: Hainaut
+  location: Charleroi
+  dates:
+    - 2026-04-05
+    - 2026-07-12
+  distance: 23km loop
+  notes: I did this hike in two parts- the first time the longer nature section and on the second time the more industrial section.
+  photos:
+    - url: /bel-hikes/18102368225300143.webp
+      caption: Terril St. Theodore Nouveau
+    - url: /bel-hikes/18132836281529657.webp
+      caption: Martinet, a former coal site.
+    - url: /bel-hikes/17882714058459010.webp
+    - url: /bel-hikes/18331941091253822.webp
+
+
+- name: Meerdonk
+  region: East Flanders
+  location: Meerdonk
+  dates:
+    - 2026-04-26
+  distance:
+  notes: Famous for Tulip fields, close to the dutch border.
+  photos:
+    - url: /bel-hikes/18078660602159718.webp
+      caption: Tulips
+
+
+- name: Sy
+  region: Liege
+  location: Sy
+  dates:
+    - 2026-05-24
+  distance: 14km loop
+  notes:
+  photos:
+    - url: /bel-hikes/18121089394734423.webp
+      caption: Vieuxville
+
+
+- name: Pepinster to Trooz
+  region: Liege
+  location: Trooz
+  dates:
+    - 2026-06-24
+  distance: 24km
+  notes:
+  photos:
+    - url: /bel-hikes/18053218442775082.webp
+      caption: There is a private property full of different kinds of exotic animals and flightless birds in Fraipont.
+
+
+- name: Tour de Panne
+  region: West Flanders
+  location: De Panne
+  dates:
+    - 2026-06-21
+  distance: 22km
+  notes: Cross border hike starting from De Panne to Bray-Dunes in France and back.
+  photos:
+    - url: /bel-hikes/17904984396440593.webp
+      caption: Beach in Bray-Dunes (FR)
+
+
+- name: Lustin to Dinant
+  region: Namur
+  location: Dinant
+  dates:
+    - 2026-07-05
+  distance: 25km
+  notes:
+  photos:
+    - url: /bel-hikes/17957322636157058.webp
+      caption: Anhee
+
+
+- name: Sonian woods
+  region: Brussels
+  location: Calevoet
+  dates:
+    - 2026-09-05
+  distance: 12km
+  notes: Calevoet station to Fox food court
+  photos:
+    - url: /bel-hikes/18069088949735679.webp
+      caption: Sonian woods
+
+
+- name: Coastal Hike Challenge
+  region: West Flanders
+  location: De Panne
+  dates:
+    - 2026-09-12
+  distance: 38km
+  notes: From De Panne to Oostende
+  photos:
+    - url: /bel-hikes/18103474856217120.webp
+      caption: SILT in Middelkerke
 
 
 - name: In Flanders Fields

@@ -118,10 +118,10 @@ img {
   text-align: center;
 }
 
-/* 2 to 4 photos: uniform 4:3 frame with smart cropping so vertical & horizontal mix cleanly */
+/* 2 to 4 photos: uniform 4:4 frame with smart cropping so vertical & horizontal mix cleanly */
 .hike-gallery.multi-photo {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(1, 1fr);
   gap: 0rem;
 }
 
@@ -133,6 +133,9 @@ img {
   object-fit: cover;
   object-position: center;
 }
+
+
+
 
 .hike-entry {
   padding-bottom: 3.5rem;

@@ -1,13 +1,13 @@
 ---
 layout: defaults
 title: Hiking in Belgium
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 ## Hiking in Belgium
 
 Log of trails I have hiked across Belgium and neighboring border regions. <br>
-({{ site.data.bel_hikes | size }} trails).
+({{ site.data.bel_hikes | size }}+ trails).
 
 <div id="hike-list">
   {% for hike in site.data.bel_hikes %}
@@ -15,13 +15,13 @@ Log of trails I have hiked across Belgium and neighboring border regions. <br>
     {% assign first_date = sorted_dates | first %}
     <article class="hike-entry"
              id="{{ hike.name | slugify }}"
-             data-date="{{ latest_date | date: '%Y-%m-%d' }}"
+             data-date="{{ first_date | date: '%Y-%m-%d' }}"
              data-region="{{ hike.region }}">
       <h3>{{ hike.name }}</h3>
 
 {% if hike.photos %}
 <div class="hike-gallery {% if hike.photos.size == 1 %}single-photo{% else %}multi-photo{% endif %}">
-  {% for photo in hike.photos limit:4 %}
+  {% for photo in hike.photos limit:1 %}
   <figure>
     <img src="{{ site.media_url }}{{ photo.url }}" alt="{{ photo.caption | default: hike.name }}" loading="lazy">
     {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
@@ -29,11 +29,11 @@ Log of trails I have hiked across Belgium and neighboring border regions. <br>
   {% endfor %}
 </div>
 
-{% if hike.photos.size > 4 %}
+{% if hike.photos.size > 1 %}
 <details class="more-photos">
-  <summary>Show all {{ hike.photos.size }} photos (+{{ hike.photos.size | minus: 4 }} more)</summary>
+  <summary>Show all {{ hike.photos.size }} photos (+{{ hike.photos.size | minus: 1 }} more)</summary>
   <div class="hike-gallery multi-photo" style="margin-top: 1rem;">
-    {% for photo in hike.photos offset:4 %}
+    {% for photo in hike.photos offset:1 %}
     <figure>
       <img src="{{ site.media_url }}{{ photo.url }}" alt="{{ photo.caption | default: hike.name }}" loading="lazy">
       {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
