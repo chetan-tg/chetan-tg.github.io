@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Migrating from Leaflet 1.x to 2.0 | Chetan Giraddi</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Migrating from Leaflet 1.x to 2.0" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Personal homepage" />
+<meta property="og:description" content="Personal homepage" />
+<link rel="canonical" href="http://localhost:4000/assets/leaflet/MIGRATION.html" />
+<meta property="og:url" content="http://localhost:4000/assets/leaflet/MIGRATION.html" />
+<meta property="og:site_name" content="Chetan Giraddi" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Migrating from Leaflet 1.x to 2.0" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Personal homepage","headline":"Migrating from Leaflet 1.x to 2.0","url":"http://localhost:4000/assets/leaflet/MIGRATION.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=47920d9cda6bb5cc641fb0a8b55931b0f091dd46">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="http://localhost:4000/">Chetan Giraddi</a></h1>
+      
+
+      <h1 id="migrating-from-leaflet-1x-to-20">Migrating from Leaflet 1.x to 2.0</h1>
+
+<p>Leaflet 2.0 is published as ES modules, uses classes instead of factory functions, and handles input with Pointer
+Events. Your maps, layers, options and most method calls work as before. The changes are in how you load Leaflet and
+create objects, plus a set of smaller renames and removals.</p>
+
+<p>Most changes are loud. A removed API throws an error or logs one console message that says what to use instead, so
+running your app finds most of what’s left to fix. Changes that give no error are marked <strong>Silent</strong>, so check
+those by hand.</p>
+
+<p>Leaflet 2.0 supports <a href="https://web.dev/baseline">Baseline 2022</a> browsers (Safari 15.4+). Internet Explorer and other
+legacy browsers are no longer supported.</p>
+
+<p>The guide has two parts:</p>
+
+<ul>
+  <li><a href="#part-1-upgrading-an-app">Part 1, upgrading an app</a>, with the most common changes first.</li>
+  <li><a href="#part-2-plugins-and-extensions">Part 2, plugins and extensions</a>, for code that subclasses Leaflet or uses its
+internals.</li>
+</ul>
+
+<h2 id="part-1-upgrading-an-app">Part 1: Upgrading an app</h2>
+
+<h3 id="1-load-leaflet-as-a-module">1. Load Leaflet as a module</h3>
+
+<p><code class="language-plaintext highlighter-rouge">dist/leaflet.js</code> is now an ES module, so a plain <code class="language-plaintext highlighter-rouge">&lt;script&gt;</code> tag fails with a syntax error. Use an import map with a
+module script:</p>
+
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;link</span> <span class="na">rel=</span><span class="s">"stylesheet"</span> <span class="na">href=</span><span class="s">"https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.css"</span><span class="nt">&gt;</span>
+
+<span class="nt">&lt;script </span><span class="na">type=</span><span class="s">"importmap"</span><span class="nt">&gt;</span>
+	<span class="p">{</span><span class="dl">"</span><span class="s2">imports</span><span class="dl">"</span><span class="p">:</span> <span class="p">{</span><span class="dl">"</span><span class="s2">leaflet</span><span class="dl">"</span><span class="p">:</span> <span class="dl">"</span><span class="s2">https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.js</span><span class="dl">"</span><span class="p">}}</span>
+<span class="nt">&lt;/script&gt;</span>
+
+<span class="nt">&lt;script </span><span class="na">type=</span><span class="s">"module"</span><span class="nt">&gt;</span>
+	<span class="k">import</span> <span class="p">{</span><span class="nx">LeafletMap</span><span class="p">,</span> <span class="nx">TileLayer</span><span class="p">,</span> <span class="nx">Marker</span><span class="p">}</span> <span class="k">from</span> <span class="dl">'</span><span class="s1">leaflet</span><span class="dl">'</span><span class="p">;</span>
+
+	<span class="kd">const</span> <span class="nx">map</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">LeafletMap</span><span class="p">(</span><span class="dl">'</span><span class="s1">map</span><span class="dl">'</span><span class="p">).</span><span class="nx">setView</span><span class="p">([</span><span class="mf">51.505</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.09</span><span class="p">],</span> <span class="mi">13</span><span class="p">);</span>
+	<span class="k">new</span> <span class="nx">TileLayer</span><span class="p">(</span><span class="dl">'</span><span class="s1">https://tile.openstreetmap.org/{z}/{x}/{y}.png</span><span class="dl">'</span><span class="p">,</span> <span class="p">{</span><span class="na">maxZoom</span><span class="p">:</span> <span class="mi">19</span><span class="p">}).</span><span class="nx">addTo</span><span class="p">(</span><span class="nx">map</span><span class="p">);</span>
+	<span class="k">new</span> <span class="nx">Marker</span><span class="p">([</span><span class="mf">51.5</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.09</span><span class="p">]).</span><span class="nx">addTo</span><span class="p">(</span><span class="nx">map</span><span class="p">);</span>
+<span class="nt">&lt;/script&gt;</span>
+</code></pre></div></div>
+
+<p>Variables in a module script aren’t global. If other scripts on the page need the map, assign it to <code class="language-plaintext highlighter-rouge">window</code>
+yourself.</p>
+
+<p>If you’d rather keep a global <code class="language-plaintext highlighter-rouge">L</code>, use <code class="language-plaintext highlighter-rouge">dist/leaflet-global.js</code> with a regular script tag. It mirrors the module
+exports, so the rest of this guide still applies (<code class="language-plaintext highlighter-rouge">new L.Marker(...)</code>, <code class="language-plaintext highlighter-rouge">L.ZoomControl</code>). It no longer supports AMD,
+CommonJS or <code class="language-plaintext highlighter-rouge">L.noConflict()</code>.</p>
+
+<p>With a bundler, the package no longer has a default export:</p>
+
+<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// 1.x</span>
+<span class="k">import</span> <span class="nx">L</span> <span class="k">from</span> <span class="dl">'</span><span class="s1">leaflet</span><span class="dl">'</span><span class="p">;</span>
+
+<span class="c1">// 2.0</span>
+<span class="k">import</span> <span class="o">*</span> <span class="k">as</span> <span class="nx">L</span> <span class="k">from</span> <span class="dl">'</span><span class="s1">leaflet</span><span class="dl">'</span><span class="p">;</span> <span class="c1">// or named imports: import {LeafletMap, Marker} from 'leaflet';</span>
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">import 'leaflet/dist/leaflet.css'</code> works as before. Other deep imports, from <code class="language-plaintext highlighter-rouge">leaflet/src/...</code> or
+<code class="language-plaintext highlighter-rouge">leaflet/dist/...</code>, no longer resolve.</p>
+
+<p>The ES module doesn’t define a global <code class="language-plaintext highlighter-rouge">L</code>. Plugins that expect <code class="language-plaintext highlighter-rouge">window.L</code> need a version that supports Leaflet 2, or
+the global build.</p>
+
+<h3 id="2-replace-factory-functions-with-new">2. Replace factory functions with <code class="language-plaintext highlighter-rouge">new</code></h3>
+
+<p>The lowercase factory functions are gone. Call the class constructor instead:</p>
+
+<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// 1.x</span>
+<span class="kd">const</span> <span class="nx">map</span> <span class="o">=</span> <span class="nx">L</span><span class="p">.</span><span class="nx">map</span><span class="p">(</span><span class="dl">'</span><span class="s1">map</span><span class="dl">'</span><span class="p">);</span>
+<span class="nx">L</span><span class="p">.</span><span class="nx">marker</span><span class="p">([</span><span class="mf">51.5</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.09</span><span class="p">]).</span><span class="nx">bindPopup</span><span class="p">(</span><span class="dl">'</span><span class="s1">Hi</span><span class="dl">'</span><span class="p">).</span><span class="nx">addTo</span><span class="p">(</span><span class="nx">map</span><span class="p">);</span>
+<span class="nx">L</span><span class="p">.</span><span class="nx">control</span><span class="p">.</span><span class="nx">layers</span><span class="p">(</span><span class="nx">baseLayers</span><span class="p">,</span> <span class="nx">overlays</span><span class="p">).</span><span class="nx">addTo</span><span class="p">(</span><span class="nx">map</span><span class="p">);</span>
+
+<span class="c1">// 2.0</span>
+<span class="kd">const</span> <span class="nx">map</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">LeafletMap</span><span class="p">(</span><span class="dl">'</span><span class="s1">map</span><span class="dl">'</span><span class="p">);</span>
+<span class="k">new</span> <span class="nx">Marker</span><span class="p">([</span><span class="mf">51.5</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.09</span><span class="p">]).</span><span class="nx">bindPopup</span><span class="p">(</span><span class="dl">'</span><span class="s1">Hi</span><span class="dl">'</span><span class="p">).</span><span class="nx">addTo</span><span class="p">(</span><span class="nx">map</span><span class="p">);</span>
+<span class="k">new</span> <span class="nx">LayersControl</span><span class="p">(</span><span class="nx">baseLayers</span><span class="p">,</span> <span class="nx">overlays</span><span class="p">).</span><span class="nx">addTo</span><span class="p">(</span><span class="nx">map</span><span class="p">);</span>
+</code></pre></div></div>
+
+<p>Most factories become the capitalized class name: <code class="language-plaintext highlighter-rouge">L.tileLayer</code> → <code class="language-plaintext highlighter-rouge">TileLayer</code>, <code class="language-plaintext highlighter-rouge">L.geoJSON</code> → <code class="language-plaintext highlighter-rouge">GeoJSON</code>,
+<code class="language-plaintext highlighter-rouge">L.latLng</code> → <code class="language-plaintext highlighter-rouge">LatLng</code>. The exceptions are the nested names in the next section, and <code class="language-plaintext highlighter-rouge">L.map</code>, which becomes
+<code class="language-plaintext highlighter-rouge">LeafletMap</code>.</p>
+
+<p><code class="language-plaintext highlighter-rouge">Map</code> is exported too, but importing it shadows JavaScript’s built-in <code class="language-plaintext highlighter-rouge">Map</code> in that module, so the docs use
+<code class="language-plaintext highlighter-rouge">LeafletMap</code>. With the global build, <code class="language-plaintext highlighter-rouge">new L.Map(...)</code> is fine.</p>
+
+<p>Factories passed <code class="language-plaintext highlighter-rouge">null</code> through (<code class="language-plaintext highlighter-rouge">L.latLng(null)</code> returned <code class="language-plaintext highlighter-rouge">null</code>), but <code class="language-plaintext highlighter-rouge">new LatLng(null)</code> and <code class="language-plaintext highlighter-rouge">new Point(null)</code>
+throw. Check with <code class="language-plaintext highlighter-rouge">LatLng.validate()</code> first if the input can be missing.</p>
+
+<h3 id="3-use-the-flat-class-names">3. Use the flat class names</h3>
+
+<p>Classes that were nested under another class are now top-level exports with their own names:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>1.x</th>
+      <th>2.0</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Control.Zoom</code>, <code class="language-plaintext highlighter-rouge">Control.Attribution</code>, <code class="language-plaintext highlighter-rouge">Control.Layers</code>, <code class="language-plaintext highlighter-rouge">Control.Scale</code></td>
+      <td><code class="language-plaintext highlighter-rouge">ZoomControl</code>, <code class="language-plaintext highlighter-rouge">AttributionControl</code>, <code class="language-plaintext highlighter-rouge">LayersControl</code>, <code class="language-plaintext highlighter-rouge">ScaleControl</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">TileLayer.WMS</code> (<code class="language-plaintext highlighter-rouge">L.tileLayer.wms</code>)</td>
+      <td><code class="language-plaintext highlighter-rouge">WMSTileLayer</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Icon.Default</code></td>
+      <td><code class="language-plaintext highlighter-rouge">DefaultIcon</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">CRS.EPSG3857</code>, <code class="language-plaintext highlighter-rouge">CRS.EPSG3395</code>, <code class="language-plaintext highlighter-rouge">CRS.EPSG4326</code>, <code class="language-plaintext highlighter-rouge">CRS.EPSG900913</code></td>
+      <td><code class="language-plaintext highlighter-rouge">EPSG3857</code>, <code class="language-plaintext highlighter-rouge">EPSG3395</code>, <code class="language-plaintext highlighter-rouge">EPSG4326</code>, <code class="language-plaintext highlighter-rouge">EPSG900913</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">CRS.Simple</code>, <code class="language-plaintext highlighter-rouge">CRS.Earth</code></td>
+      <td><code class="language-plaintext highlighter-rouge">SimpleCRS</code>, <code class="language-plaintext highlighter-rouge">EarthCRS</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Projection.LonLat</code>, <code class="language-plaintext highlighter-rouge">Projection.Mercator</code>, <code class="language-plaintext highlighter-rouge">Projection.SphericalMercator</code></td>
+      <td><code class="language-plaintext highlighter-rouge">LonLatProjection</code>, <code class="language-plaintext highlighter-rouge">MercatorProjection</code>, <code class="language-plaintext highlighter-rouge">SphericalMercatorProjection</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Map.BoxZoom</code>, <code class="language-plaintext highlighter-rouge">Map.DoubleClickZoom</code>, <code class="language-plaintext highlighter-rouge">Map.Drag</code>, <code class="language-plaintext highlighter-rouge">Map.Keyboard</code>, <code class="language-plaintext highlighter-rouge">Map.ScrollWheelZoom</code>, <code class="language-plaintext highlighter-rouge">Map.TapHold</code>, <code class="language-plaintext highlighter-rouge">Map.TouchZoom</code></td>
+      <td><code class="language-plaintext highlighter-rouge">BoxZoomHandler</code>, <code class="language-plaintext highlighter-rouge">DoubleClickZoomHandler</code>, <code class="language-plaintext highlighter-rouge">DragHandler</code>, <code class="language-plaintext highlighter-rouge">KeyboardHandler</code>, <code class="language-plaintext highlighter-rouge">ScrollWheelZoomHandler</code>, <code class="language-plaintext highlighter-rouge">TapHoldHandler</code>, <code class="language-plaintext highlighter-rouge">PinchZoomHandler</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// 1.x</span>
+<span class="kd">const</span> <span class="nx">map</span> <span class="o">=</span> <span class="nx">L</span><span class="p">.</span><span class="nx">map</span><span class="p">(</span><span class="dl">'</span><span class="s1">map</span><span class="dl">'</span><span class="p">,</span> <span class="p">{</span><span class="na">crs</span><span class="p">:</span> <span class="nx">L</span><span class="p">.</span><span class="nx">CRS</span><span class="p">.</span><span class="nx">Simple</span><span class="p">});</span>
+<span class="nx">L</span><span class="p">.</span><span class="nx">control</span><span class="p">.</span><span class="nx">scale</span><span class="p">().</span><span class="nx">addTo</span><span class="p">(</span><span class="nx">map</span><span class="p">);</span>
+
+<span class="c1">// 2.0</span>
+<span class="kd">const</span> <span class="nx">map</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">LeafletMap</span><span class="p">(</span><span class="dl">'</span><span class="s1">map</span><span class="dl">'</span><span class="p">,</span> <span class="p">{</span><span class="na">crs</span><span class="p">:</span> <span class="nx">SimpleCRS</span><span class="p">});</span>
+<span class="k">new</span> <span class="nx">ScaleControl</span><span class="p">().</span><span class="nx">addTo</span><span class="p">(</span><span class="nx">map</span><span class="p">);</span>
+</code></pre></div></div>
+
+<h3 id="4-use-pointer-events-instead-of-mouse-events">4. Use pointer events instead of mouse events</h3>
+
+<p>Leaflet listens to <a href="https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events">Pointer Events</a>, which cover
+mouse, touch and pen with one set of events. The <code class="language-plaintext highlighter-rouge">mouse*</code> events on the map and layers are renamed:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>1.x</th>
+      <th>2.0</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">mousedown</code>, <code class="language-plaintext highlighter-rouge">mouseup</code>, <code class="language-plaintext highlighter-rouge">mousemove</code></td>
+      <td><code class="language-plaintext highlighter-rouge">pointerdown</code>, <code class="language-plaintext highlighter-rouge">pointerup</code>, <code class="language-plaintext highlighter-rouge">pointermove</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">mouseover</code>, <code class="language-plaintext highlighter-rouge">mouseout</code></td>
+      <td><code class="language-plaintext highlighter-rouge">pointerover</code>, <code class="language-plaintext highlighter-rouge">pointerout</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">keypress</code></td>
+      <td><code class="language-plaintext highlighter-rouge">keydown</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p><code class="language-plaintext highlighter-rouge">click</code>, <code class="language-plaintext highlighter-rouge">dblclick</code> and <code class="language-plaintext highlighter-rouge">contextmenu</code> don’t change.</p>
+
+<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// 1.x</span>
+<span class="nx">layer</span><span class="p">.</span><span class="nx">on</span><span class="p">({</span><span class="na">mouseover</span><span class="p">:</span> <span class="nx">highlight</span><span class="p">,</span> <span class="na">mouseout</span><span class="p">:</span> <span class="nx">reset</span><span class="p">});</span>
+
+<span class="c1">// 2.0</span>
+<span class="nx">layer</span><span class="p">.</span><span class="nx">on</span><span class="p">({</span><span class="na">pointerover</span><span class="p">:</span> <span class="nx">highlight</span><span class="p">,</span> <span class="na">pointerout</span><span class="p">:</span> <span class="nx">reset</span><span class="p">});</span>
+</code></pre></div></div>
+
+<p>Listening to a removed event logs an error once, and the listener never runs.</p>
+
+<p><strong>Silent:</strong> pointer events fire for touch and pen too. For example, <code class="language-plaintext highlighter-rouge">pointermove</code> fires while a finger drags the
+map, while <code class="language-plaintext highlighter-rouge">mousemove</code> didn’t. If a handler is meant for the mouse only, check <code class="language-plaintext highlighter-rouge">e.originalEvent.pointerType</code>.</p>
+
+<p>A few related renames:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">map.mouseEventToContainerPoint</code>, <code class="language-plaintext highlighter-rouge">mouseEventToLayerPoint</code> and <code class="language-plaintext highlighter-rouge">mouseEventToLatLng</code> → <code class="language-plaintext highlighter-rouge">pointerEventTo...</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">DomEvent.getMousePosition</code> → <code class="language-plaintext highlighter-rouge">DomEvent.getPointerPosition</code>.</li>
+  <li>The <code class="language-plaintext highlighter-rouge">bubblingMouseEvents</code> option → <code class="language-plaintext highlighter-rouge">bubblingPointerEvents</code>. The old name still works.</li>
+  <li>The <code class="language-plaintext highlighter-rouge">touchZoom</code> map option and handler → <code class="language-plaintext highlighter-rouge">pinchZoom</code>. The old name still works and logs a warning.</li>
+</ul>
+
+<h3 id="5-delete-your-default-marker-icon-workaround">5. Delete your default marker icon workaround</h3>
+
+<p>The default marker is now an inline SVG and works with any bundler or CDN as is. The common 1.x fix for broken marker
+images breaks in 2.0, because the image files and <code class="language-plaintext highlighter-rouge">Icon.Default</code> are gone. Delete it:</p>
+
+<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// 1.x: delete all of this</span>
+<span class="k">import</span> <span class="nx">iconUrl</span> <span class="k">from</span> <span class="dl">'</span><span class="s1">leaflet/dist/images/marker-icon.png</span><span class="dl">'</span><span class="p">;</span>
+<span class="k">import</span> <span class="nx">iconRetinaUrl</span> <span class="k">from</span> <span class="dl">'</span><span class="s1">leaflet/dist/images/marker-icon-2x.png</span><span class="dl">'</span><span class="p">;</span>
+<span class="k">import</span> <span class="nx">shadowUrl</span> <span class="k">from</span> <span class="dl">'</span><span class="s1">leaflet/dist/images/marker-shadow.png</span><span class="dl">'</span><span class="p">;</span>
+
+<span class="k">delete</span> <span class="nx">L</span><span class="p">.</span><span class="nx">Icon</span><span class="p">.</span><span class="nx">Default</span><span class="p">.</span><span class="nx">prototype</span><span class="p">.</span><span class="nx">_getIconUrl</span><span class="p">;</span>
+<span class="nx">L</span><span class="p">.</span><span class="nx">Icon</span><span class="p">.</span><span class="nx">Default</span><span class="p">.</span><span class="nx">mergeOptions</span><span class="p">({</span><span class="nx">iconUrl</span><span class="p">,</span> <span class="nx">iconRetinaUrl</span><span class="p">,</span> <span class="nx">shadowUrl</span><span class="p">});</span>
+<span class="nx">L</span><span class="p">.</span><span class="nx">Marker</span><span class="p">.</span><span class="nx">prototype</span><span class="p">.</span><span class="nx">options</span><span class="p">.</span><span class="nx">icon</span> <span class="o">=</span> <span class="nx">L</span><span class="p">.</span><span class="nx">icon</span><span class="p">({...});</span>
+</code></pre></div></div>
+
+<p>The same goes for <code class="language-plaintext highlighter-rouge">L.Icon.Default.imagePath = ...</code> and the
+<a href="https://github.com/ghybs/leaflet-defaulticon-compatibility">leaflet-defaulticon-compatibility</a> plugin. To use your
+own icon for all markers, see <a href="#6-change-defaults-with-mergeoptions">section 6</a>.</p>
+
+<p>Other changes to the default icon:</p>
+
+<ul>
+  <li>Pass <code class="language-plaintext highlighter-rouge">color</code> to get a different pin color: <code class="language-plaintext highlighter-rouge">new Marker(latlng, {icon: new DefaultIcon({color: 'crimson'})})</code>.</li>
+  <li>Markers can be rotated with the <code class="language-plaintext highlighter-rouge">rotation</code> option (in degrees) and <code class="language-plaintext highlighter-rouge">setRotation()</code>. If you use
+leaflet-rotatedmarker, replace its <code class="language-plaintext highlighter-rouge">rotationAngle</code> option with <code class="language-plaintext highlighter-rouge">rotation</code>. <strong>Silent:</strong> the plugin doesn’t work on
+2.0, so <code class="language-plaintext highlighter-rouge">rotationAngle</code> does nothing.</li>
+  <li><strong>Silent:</strong> the shadow is part of the icon image, so the icon is 25×46 pixels instead of 25×41 and there’s no
+separate shadow image. If you pass your own 25×41 images to <code class="language-plaintext highlighter-rouge">DefaultIcon</code>, also pass <code class="language-plaintext highlighter-rouge">iconSize: [25, 41]</code> and
+<code class="language-plaintext highlighter-rouge">shadowUrl</code>, or use <code class="language-plaintext highlighter-rouge">Icon</code>.</li>
+</ul>
+
+<h3 id="6-change-defaults-with-mergeoptions">6. Change defaults with <code class="language-plaintext highlighter-rouge">mergeOptions</code></h3>
+
+<p>Classes keep their default options in a static <code class="language-plaintext highlighter-rouge">defaultOptions</code> property instead of <code class="language-plaintext highlighter-rouge">prototype.options</code>, so code
+that sets defaults on the prototype throws a “Cannot set properties of undefined” error:</p>
+
+<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// 1.x</span>
+<span class="nx">L</span><span class="p">.</span><span class="nx">Marker</span><span class="p">.</span><span class="nx">prototype</span><span class="p">.</span><span class="nx">options</span><span class="p">.</span><span class="nx">icon</span> <span class="o">=</span> <span class="nx">myIcon</span><span class="p">;</span>
+
+<span class="c1">// 2.0</span>
+<span class="nx">Marker</span><span class="p">.</span><span class="nx">mergeOptions</span><span class="p">({</span><span class="na">icon</span><span class="p">:</span> <span class="nx">myIcon</span><span class="p">});</span>
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">mergeOptions</code> also works in 1.x.</p>
+
+<h3 id="7-write-custom-classes-as-es-classes">7. Write custom classes as ES classes</h3>
+
+<p><code class="language-plaintext highlighter-rouge">L.Class.extend()</code> and <code class="language-plaintext highlighter-rouge">L.Control.extend()</code> are gone, and so is <code class="language-plaintext highlighter-rouge">initialize()</code>. Write a class that extends the Leaflet
+class, put defaults in <code class="language-plaintext highlighter-rouge">static defaultOptions</code>, and put setup code in <code class="language-plaintext highlighter-rouge">constructor()</code> after <code class="language-plaintext highlighter-rouge">super()</code>:</p>
+
+<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// 1.x</span>
+<span class="kd">const</span> <span class="nx">InfoControl</span> <span class="o">=</span> <span class="nx">L</span><span class="p">.</span><span class="nx">Control</span><span class="p">.</span><span class="nx">extend</span><span class="p">({</span>
+	<span class="na">options</span><span class="p">:</span> <span class="p">{</span><span class="na">position</span><span class="p">:</span> <span class="dl">'</span><span class="s1">topright</span><span class="dl">'</span><span class="p">},</span>
+
+	<span class="nx">initialize</span><span class="p">(</span><span class="nx">title</span><span class="p">,</span> <span class="nx">options</span><span class="p">)</span> <span class="p">{</span>
+		<span class="k">this</span><span class="p">.</span><span class="nx">_title</span> <span class="o">=</span> <span class="nx">title</span><span class="p">;</span>
+		<span class="nx">L</span><span class="p">.</span><span class="nx">setOptions</span><span class="p">(</span><span class="k">this</span><span class="p">,</span> <span class="nx">options</span><span class="p">);</span>
+	<span class="p">},</span>
+
+	<span class="nx">onAdd</span><span class="p">(</span><span class="nx">map</span><span class="p">)</span> <span class="p">{</span>
+		<span class="kd">const</span> <span class="nx">div</span> <span class="o">=</span> <span class="nx">L</span><span class="p">.</span><span class="nx">DomUtil</span><span class="p">.</span><span class="nx">create</span><span class="p">(</span><span class="dl">'</span><span class="s1">div</span><span class="dl">'</span><span class="p">,</span> <span class="dl">'</span><span class="s1">info</span><span class="dl">'</span><span class="p">);</span>
+		<span class="nx">div</span><span class="p">.</span><span class="nx">textContent</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">_title</span><span class="p">;</span>
+		<span class="k">return</span> <span class="nx">div</span><span class="p">;</span>
+	<span class="p">}</span>
+<span class="p">});</span>
+
+<span class="c1">// 2.0</span>
+<span class="kd">class</span> <span class="nx">InfoControl</span> <span class="kd">extends</span> <span class="nx">Control</span> <span class="p">{</span>
+	<span class="kd">static</span> <span class="nx">defaultOptions</span> <span class="o">=</span> <span class="p">{</span><span class="na">position</span><span class="p">:</span> <span class="dl">'</span><span class="s1">topright</span><span class="dl">'</span><span class="p">};</span>
+
+	<span class="kd">constructor</span><span class="p">(</span><span class="nx">title</span><span class="p">,</span> <span class="nx">options</span><span class="p">)</span> <span class="p">{</span>
+		<span class="k">super</span><span class="p">(</span><span class="nx">options</span><span class="p">);</span>
+		<span class="k">this</span><span class="p">.</span><span class="nx">_title</span> <span class="o">=</span> <span class="nx">title</span><span class="p">;</span>
+	<span class="p">}</span>
+
+	<span class="nx">onAdd</span><span class="p">(</span><span class="nx">map</span><span class="p">)</span> <span class="p">{</span>
+		<span class="kd">const</span> <span class="nx">div</span> <span class="o">=</span> <span class="nx">DomUtil</span><span class="p">.</span><span class="nx">create</span><span class="p">(</span><span class="dl">'</span><span class="s1">div</span><span class="dl">'</span><span class="p">,</span> <span class="dl">'</span><span class="s1">info</span><span class="dl">'</span><span class="p">);</span>
+		<span class="nx">div</span><span class="p">.</span><span class="nx">textContent</span> <span class="o">=</span> <span class="k">this</span><span class="p">.</span><span class="nx">_title</span><span class="p">;</span>
+		<span class="k">return</span> <span class="nx">div</span><span class="p">;</span>
+	<span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<p>The defaults in <code class="language-plaintext highlighter-rouge">static defaultOptions</code> are merged with the parent’s defaults, as <code class="language-plaintext highlighter-rouge">options</code> were in 1.x. A class
+with an <code class="language-plaintext highlighter-rouge">initialize()</code> method throws when constructed, with a message to rename it.</p>
+
+<p>If the class was created with <code class="language-plaintext highlighter-rouge">extend</code> in code you don’t control, such as an old plugin, that plugin needs a version
+that supports Leaflet 2.</p>
+
+<h3 id="8-use-the-platform-instead-of-removed-utilities">8. Use the platform instead of removed utilities</h3>
+
+<p>Utilities with native equivalents are removed. Most are one-line replacements:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>1.x</th>
+      <th>2.0</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">L.extend(a, b)</code>, <code class="language-plaintext highlighter-rouge">Util.extend(a, b)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Object.assign(a, b)</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">L.bind(fn, obj)</code>, <code class="language-plaintext highlighter-rouge">Util.bind(fn, obj)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">fn.bind(obj)</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">L.stamp(obj)</code>, <code class="language-plaintext highlighter-rouge">L.setOptions(obj, options)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Util.stamp(obj)</code>, <code class="language-plaintext highlighter-rouge">Util.setOptions(obj, options)</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Util.create(proto)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Object.create(proto)</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Util.isArray(a)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Array.isArray(a)</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Util.indexOf(arr, x)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">arr.indexOf(x)</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Util.trim(str)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">str.trim()</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Util.getParamString(obj)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">'?' + new URLSearchParams(obj)</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Util.requestAnimFrame(fn)</code>, <code class="language-plaintext highlighter-rouge">Util.cancelAnimFrame(id)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">requestAnimationFrame(fn)</code>, <code class="language-plaintext highlighter-rouge">cancelAnimationFrame(id)</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Util.emptyImageUrl</code></td>
+      <td><code class="language-plaintext highlighter-rouge">'data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs='</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomUtil.addClass(el, name)</code>, <code class="language-plaintext highlighter-rouge">removeClass</code>, <code class="language-plaintext highlighter-rouge">hasClass</code></td>
+      <td><code class="language-plaintext highlighter-rouge">el.classList.add(name)</code>, <code class="language-plaintext highlighter-rouge">remove</code>, <code class="language-plaintext highlighter-rouge">contains</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomUtil.setClass(el, name)</code>, <code class="language-plaintext highlighter-rouge">getClass(el)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">el.setAttribute('class', name)</code>, <code class="language-plaintext highlighter-rouge">el.getAttribute('class')</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomUtil.remove(el)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">el.remove()</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomUtil.empty(el)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">el.replaceChildren()</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomUtil.setOpacity(el, value)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">el.style.opacity = value</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomUtil.getStyle(el, prop)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">getComputedStyle(el)[prop]</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomUtil.TRANSFORM</code>, <code class="language-plaintext highlighter-rouge">TRANSITION</code>, <code class="language-plaintext highlighter-rouge">TRANSITION_END</code></td>
+      <td><code class="language-plaintext highlighter-rouge">'transform'</code>, <code class="language-plaintext highlighter-rouge">'transition'</code>, <code class="language-plaintext highlighter-rouge">'transitionend'</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomUtil.disableTextSelection()</code>, <code class="language-plaintext highlighter-rouge">enableTextSelection()</code></td>
+      <td><code class="language-plaintext highlighter-rouge">user-select: none</code> in CSS</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomEvent.addListener</code>, <code class="language-plaintext highlighter-rouge">removeListener</code></td>
+      <td><code class="language-plaintext highlighter-rouge">DomEvent.on</code>, <code class="language-plaintext highlighter-rouge">DomEvent.off</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DomEvent.getPropagationPath(e)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">e.composedPath()</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">layer.addEventListener</code>, <code class="language-plaintext highlighter-rouge">removeEventListener</code>, <code class="language-plaintext highlighter-rouge">addOneTimeEventListener</code>, <code class="language-plaintext highlighter-rouge">fireEvent</code>, <code class="language-plaintext highlighter-rouge">hasEventListeners</code></td>
+      <td><code class="language-plaintext highlighter-rouge">layer.on</code>, <code class="language-plaintext highlighter-rouge">off</code>, <code class="language-plaintext highlighter-rouge">once</code>, <code class="language-plaintext highlighter-rouge">fire</code>, <code class="language-plaintext highlighter-rouge">listens</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">layerGroup.invoke('method', arg)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">layerGroup.eachLayer(l =&gt; l.method(arg))</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The <code class="language-plaintext highlighter-rouge">Browser</code> namespace is removed too. Detect what you need directly:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>1.x</th>
+      <th>2.0</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Browser.mobile</code></td>
+      <td><code class="language-plaintext highlighter-rouge">matchMedia('(pointer: coarse)').matches</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Browser.retina</code></td>
+      <td><code class="language-plaintext highlighter-rouge">devicePixelRatio &gt; 1</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Browser.touch</code>, <code class="language-plaintext highlighter-rouge">Browser.pointer</code></td>
+      <td>always <code class="language-plaintext highlighter-rouge">true</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Browser.ie</code>, <code class="language-plaintext highlighter-rouge">webkit</code>, <code class="language-plaintext highlighter-rouge">android</code>, <code class="language-plaintext highlighter-rouge">safari</code> and other engine flags</td>
+      <td>feature detection, or remove the branch</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The <code class="language-plaintext highlighter-rouge">leaflet-safari</code> CSS class and the <code class="language-plaintext highlighter-rouge">L_NO_TOUCH</code> and <code class="language-plaintext highlighter-rouge">L_DISABLE_3D</code> globals are gone as well.</p>
+
+<h3 id="9-smaller-changes">9. Smaller changes</h3>
+
+<p>Map and layer options:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">preferCanvas: true</code> is removed and logs an error. Use <code class="language-plaintext highlighter-rouge">renderer: new Canvas()</code> instead.</li>
+  <li>A circle no longer takes the radius as the second argument, and passing it there throws. <code class="language-plaintext highlighter-rouge">L.circle(latlng, 200)</code>
+becomes <code class="language-plaintext highlighter-rouge">new Circle(latlng, {radius: 200})</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">LatLng</code> and <code class="language-plaintext highlighter-rouge">Point</code> throw for coordinates that aren’t numbers or numeric strings, and so does a non-numeric
+altitude or <code class="language-plaintext highlighter-rouge">radius</code>. 1.x turned <code class="language-plaintext highlighter-rouge">null</code>, <code class="language-plaintext highlighter-rouge">''</code> and booleans into <code class="language-plaintext highlighter-rouge">0</code> or <code class="language-plaintext highlighter-rouge">1</code>, so data with empty coordinates put
+markers at 0. Filter it with <code class="language-plaintext highlighter-rouge">LatLng.validate()</code>, which returns exactly what the constructor accepts.</li>
+  <li><strong>Silent:</strong> <code class="language-plaintext highlighter-rouge">aria-keyshortcuts</code> is no longer set on the map container, because it only matched US keyboards. Set
+<code class="language-plaintext highlighter-rouge">ariaKeyShortcuts: true</code> to bring it back, or pass a string for other layouts.</li>
+  <li><strong>Silent:</strong> with <code class="language-plaintext highlighter-rouge">detectRetina</code> on a retina screen, <code class="language-plaintext highlighter-rouge">minNativeZoom</code> and <code class="language-plaintext highlighter-rouge">maxNativeZoom</code> now request the right
+zoom level from the server. If you added 1 to them to work around this, remove it.</li>
+  <li><strong>Silent:</strong> <code class="language-plaintext highlighter-rouge">detectRetina</code> applies only at a device pixel ratio of 1.5 or higher. 1.x used it on any screen above 1,
+so screens scaled to 125% now get regular tiles, with readable labels.</li>
+  <li><strong>Silent:</strong> <code class="language-plaintext highlighter-rouge">tooltipAnchor</code> is mirrored for tooltips with <code class="language-plaintext highlighter-rouge">direction: 'left'</code>, not only for <code class="language-plaintext highlighter-rouge">auto</code> ones that open to
+the left. It’s ignored for <code class="language-plaintext highlighter-rouge">top</code> and <code class="language-plaintext highlighter-rouge">bottom</code> tooltips, which now attach to the middle of the icon’s top or bottom
+edge, and only its <code class="language-plaintext highlighter-rouge">y</code> applies to <code class="language-plaintext highlighter-rouge">center</code> ones. If you tuned <code class="language-plaintext highlighter-rouge">tooltipAnchor</code> or <code class="language-plaintext highlighter-rouge">offset</code> to make these directions
+line up, remove the workaround.</li>
+</ul>
+
+<p>Events and input, all <strong>Silent</strong>:</p>
+
+<ul>
+  <li>Enter and Space fire <code class="language-plaintext highlighter-rouge">click</code> on a focused marker, so <code class="language-plaintext highlighter-rouge">click</code> listeners also run from the keyboard.</li>
+  <li>The <code class="language-plaintext highlighter-rouge">&lt;canvas&gt;</code> of a canvas renderer has <code class="language-plaintext highlighter-rouge">pointer-events: none</code>, and the map finds the path under the pointer itself.
+Paths, markers and overlays below a canvas now get events, but DOM listeners added to the canvas element no longer
+fire. Listen on the layers or the map instead.</li>
+  <li><code class="language-plaintext highlighter-rouge">DomEvent.on(el, 'dblclick', ...)</code> no longer simulates double taps in iOS Safari, which doesn’t fire <code class="language-plaintext highlighter-rouge">dblclick</code> on
+touch. The map still simulates them for everything inside it.</li>
+</ul>
+
+<p>Return values and methods, all <strong>Silent</strong>:</p>
+
+<ul>
+  <li>The GeoJSON <code class="language-plaintext highlighter-rouge">filter</code> and <code class="language-plaintext highlighter-rouge">onEachFeature</code> callbacks get a Feature when the input is a bare geometry (the same object
+as <code class="language-plaintext highlighter-rouge">layer.feature</code>), and features with a <code class="language-plaintext highlighter-rouge">null</code> geometry are skipped.</li>
+  <li><code class="language-plaintext highlighter-rouge">latLngToLayerPoint</code> and <code class="language-plaintext highlighter-rouge">latLngToContainerPoint</code> return fractional pixel values. Round them if you need integers.</li>
+  <li><code class="language-plaintext highlighter-rouge">setView(center, zoom, true)</code> no longer forces a view reset. Use <code class="language-plaintext highlighter-rouge">setView(center, zoom, {reset: true})</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">zoomIn()</code>, <code class="language-plaintext highlighter-rouge">zoomOut()</code>, <code class="language-plaintext highlighter-rouge">setZoom()</code>, <code class="language-plaintext highlighter-rouge">panTo()</code> and <code class="language-plaintext highlighter-rouge">panBy()</code> build on the view a running animation is heading to,
+not the one it’s passing through. Two quick <code class="language-plaintext highlighter-rouge">zoomIn()</code> calls zoom in two levels, and <code class="language-plaintext highlighter-rouge">panTo(c).panBy(o)</code> ends at
+<code class="language-plaintext highlighter-rouge">c + o</code>. <code class="language-plaintext highlighter-rouge">getCenter()</code> and <code class="language-plaintext highlighter-rouge">getZoom()</code> still return the current view.</li>
+  <li><code class="language-plaintext highlighter-rouge">closeTooltip()</code> returns the layer instead of the tooltip, and <code class="language-plaintext highlighter-rouge">isTooltipOpen()</code> returns <code class="language-plaintext highlighter-rouge">false</code> instead of
+<code class="language-plaintext highlighter-rouge">undefined</code> when no tooltip is bound.</li>
+  <li>Popups and tooltips are no longer <code class="language-plaintext highlighter-rouge">instanceof Layer</code>. They still work with <code class="language-plaintext highlighter-rouge">addTo()</code>, <code class="language-plaintext highlighter-rouge">openOn()</code> and
+<code class="language-plaintext highlighter-rouge">map.addLayer()</code>.</li>
+</ul>
+
+<p>CSS and DOM, all <strong>Silent</strong>:</p>
+
+<ul>
+  <li>The <code class="language-plaintext highlighter-rouge">leaflet-dragging</code> class is set on the map container instead of <code class="language-plaintext highlighter-rouge">&lt;body&gt;</code>. CSS like
+<code class="language-plaintext highlighter-rouge">body.leaflet-dragging .sidebar</code> no longer matches. Use the <code class="language-plaintext highlighter-rouge">dragstart</code> and <code class="language-plaintext highlighter-rouge">dragend</code> events, or
+<code class="language-plaintext highlighter-rouge">map.dragging.moving()</code>.</li>
+  <li>Text inside the map is no longer selectable, except in popups and controls. If you put text in custom panes or in
+controls placed elsewhere on the page, set <code class="language-plaintext highlighter-rouge">user-select: text</code> on it.</li>
+  <li>Tiles no longer have <code class="language-plaintext highlighter-rouge">filter: inherit</code> in the CSS. Page-wide rules like <code class="language-plaintext highlighter-rouge">img {filter: ...}</code> now apply to tiles, and
+a filter on a tile container is no longer applied twice.</li>
+  <li>The map container has <code class="language-plaintext highlighter-rouge">isolation: isolate</code>, so <code class="language-plaintext highlighter-rouge">z-index</code> inside the map only orders things within the map. Dropdowns
+and dialogs on the page no longer end up under map panes and controls, but a pane or control can’t be raised above
+page elements either. To put the whole map on top, set <code class="language-plaintext highlighter-rouge">z-index</code> on the map container.</li>
+  <li>The layers control list is a <code class="language-plaintext highlighter-rouge">&lt;fieldset&gt;</code> instead of a <code class="language-plaintext highlighter-rouge">&lt;section&gt;</code>. Update CSS that targets it by tag.</li>
+</ul>
+
+<p>Defaults that changed:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>1.x</th>
+      <th>2.0</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">smoothFactor</code> (polylines and polygons)</td>
+      <td><code class="language-plaintext highlighter-rouge">1</code></td>
+      <td><code class="language-plaintext highlighter-rouge">0.5</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">inertiaMaxSpeed</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Infinity</code></td>
+      <td><code class="language-plaintext highlighter-rouge">1400</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">referrerPolicy</code> (tile layers)</td>
+      <td><code class="language-plaintext highlighter-rouge">false</code></td>
+      <td><code class="language-plaintext highlighter-rouge">'strict-origin-when-cross-origin'</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">tapHold</code></td>
+      <td>on in iOS Safari only</td>
+      <td>on</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="10-typescript">10. TypeScript</h3>
+
+<p>Leaflet now ships its own types, so uninstall <code class="language-plaintext highlighter-rouge">@types/leaflet</code>. TypeScript uses the package’s types once they’re
+there, and they differ from <code class="language-plaintext highlighter-rouge">@types/leaflet</code> in a few ways:</p>
+
+<ul>
+  <li>Type names are flat like the classes: <code class="language-plaintext highlighter-rouge">Control.LayersOptions</code> → <code class="language-plaintext highlighter-rouge">LayersControlOptions</code>, <code class="language-plaintext highlighter-rouge">TileLayer.WMSOptions</code> →
+<code class="language-plaintext highlighter-rouge">WMSTileLayerOptions</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">LeafletMouseEvent</code> → <code class="language-plaintext highlighter-rouge">LeafletPointerEvent</code>. <code class="language-plaintext highlighter-rouge">LeafletEventHandlerFnMap</code> is gone: each class has its own event
+map, and <code class="language-plaintext highlighter-rouge">on()</code> infers the event type from the event name.</li>
+  <li>Generic parameters are options and events, not GeoJSON properties. Instead of <code class="language-plaintext highlighter-rouge">GeoJSON&lt;MyProps&gt;</code>, type the
+callback parameter: <code class="language-plaintext highlighter-rouge">onEachFeature(feature: Feature&lt;Point, MyProps&gt;, layer)</code>. Groups take the member type first:
+<code class="language-plaintext highlighter-rouge">LayerGroup&lt;Marker&gt;</code>.</li>
+  <li>Events that bubble up to a group still have the 1.x <code class="language-plaintext highlighter-rouge">layer</code> property at runtime, but it isn’t typed. Use
+<code class="language-plaintext highlighter-rouge">e.propagatedFrom</code> instead.</li>
+  <li>There’s no global <code class="language-plaintext highlighter-rouge">L</code> namespace for script-tag code checked with <code class="language-plaintext highlighter-rouge">// @ts-check</code>.</li>
+  <li>Types are stricter in places. For example, <code class="language-plaintext highlighter-rouge">getPopup()</code> can return <code class="language-plaintext highlighter-rouge">undefined</code>, and <code class="language-plaintext highlighter-rouge">getPixelWorldBounds()</code> can
+return <code class="language-plaintext highlighter-rouge">null</code>.</li>
+</ul>
+
+<p>Typings for plugins (<code class="language-plaintext highlighter-rouge">@types/leaflet.*</code>) were written against <code class="language-plaintext highlighter-rouge">@types/leaflet</code>, so they may not compile until they’re
+updated.</p>
+
+<h2 id="part-2-plugins-and-extensions">Part 2: Plugins and extensions</h2>
+
+<p>This part covers code that subclasses Leaflet classes, adds hooks or uses its internals. Everything in Part 1 applies
+too, especially <a href="#7-write-custom-classes-as-es-classes">sections 7</a> and
+<a href="#8-use-the-platform-instead-of-removed-utilities">8</a>.</p>
+
+<p>If your plugin was ported to a 2.0 alpha, check it against the beta: <code class="language-plaintext highlighter-rouge">extend()</code> and <code class="language-plaintext highlighter-rouge">initialize()</code> were removed in
+2.0.0-beta.1, so code like <code class="language-plaintext highlighter-rouge">Control.extend({...})</code> that ran on the alphas throws “not a function” now.</p>
+
+<h3 id="11-support-1x-and-20-from-one-release">11. Support 1.x and 2.0 from one release</h3>
+
+<p>ES classes can extend the 1.x classes too, so a plugin can support both versions:</p>
+
+<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">import</span> <span class="o">*</span> <span class="k">as</span> <span class="nx">L</span> <span class="k">from</span> <span class="dl">'</span><span class="s1">leaflet</span><span class="dl">'</span><span class="p">;</span>
+
+<span class="kd">class</span> <span class="nx">MyLayer</span> <span class="kd">extends</span> <span class="nx">L</span><span class="p">.</span><span class="nx">Layer</span> <span class="p">{</span>
+	<span class="kd">constructor</span><span class="p">(</span><span class="nx">options</span><span class="p">)</span> <span class="p">{</span>
+		<span class="k">super</span><span class="p">();</span>
+		<span class="nx">L</span><span class="p">.</span><span class="nx">Util</span><span class="p">.</span><span class="nx">setOptions</span><span class="p">(</span><span class="k">this</span><span class="p">,</span> <span class="nx">options</span><span class="p">);</span>
+	<span class="p">}</span>
+<span class="p">}</span>
+
+<span class="c1">// 1.x keeps defaults on the prototype, and without a copy of its own,</span>
+<span class="c1">// mergeOptions would change the defaults of every L.Layer</span>
+<span class="k">if</span> <span class="p">(</span><span class="nx">L</span><span class="p">.</span><span class="nx">version</span><span class="p">.</span><span class="nx">startsWith</span><span class="p">(</span><span class="dl">'</span><span class="s1">1.</span><span class="dl">'</span><span class="p">))</span> <span class="p">{</span>
+	<span class="nx">MyLayer</span><span class="p">.</span><span class="nx">prototype</span><span class="p">.</span><span class="nx">options</span> <span class="o">=</span> <span class="nb">Object</span><span class="p">.</span><span class="nx">create</span><span class="p">(</span><span class="nx">L</span><span class="p">.</span><span class="nx">Layer</span><span class="p">.</span><span class="nx">prototype</span><span class="p">.</span><span class="nx">options</span><span class="p">);</span>
+<span class="p">}</span>
+<span class="nx">MyLayer</span><span class="p">.</span><span class="nx">mergeOptions</span><span class="p">({</span><span class="na">opacity</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">});</span>
+</code></pre></div></div>
+
+<ol>
+  <li>Use <code class="language-plaintext highlighter-rouge">class X extends L.Layer</code> with a <code class="language-plaintext highlighter-rouge">constructor()</code>, not <code class="language-plaintext highlighter-rouge">extend</code> or <code class="language-plaintext highlighter-rouge">initialize</code>. <code class="language-plaintext highlighter-rouge">Layer</code> doesn’t apply options
+passed to <code class="language-plaintext highlighter-rouge">super()</code> in either version, so call <code class="language-plaintext highlighter-rouge">L.Util.setOptions(this, options)</code> yourself, as 1.x <code class="language-plaintext highlighter-rouge">initialize</code>
+methods did. Classes like <code class="language-plaintext highlighter-rouge">Control</code> and <code class="language-plaintext highlighter-rouge">Marker</code> take options in <code class="language-plaintext highlighter-rouge">super()</code> in both versions.</li>
+  <li>Set defaults with <code class="language-plaintext highlighter-rouge">X.mergeOptions({...})</code> after the class. On 1.x, first give the class its own
+<code class="language-plaintext highlighter-rouge">prototype.options</code>, as above. <code class="language-plaintext highlighter-rouge">static defaultOptions</code> is the 2.0 way, but 1.x doesn’t read it.</li>
+  <li>Reach renamed classes through the namespace, <code class="language-plaintext highlighter-rouge">import * as L from 'leaflet'</code>, and fall back:
+<code class="language-plaintext highlighter-rouge">L.ZoomControl ?? L.Control.Zoom</code>. A static import of a flat name fails on 1.x.</li>
+  <li>Use <code class="language-plaintext highlighter-rouge">new</code> instead of factories. It works on both versions.</li>
+  <li>Pick event names by version (<code class="language-plaintext highlighter-rouge">L.version.startsWith('1.')</code>) instead of listening to both <code class="language-plaintext highlighter-rouge">mouse*</code> and <code class="language-plaintext highlighter-rouge">pointer*</code>.</li>
+  <li>Read a Leaflet class’s defaults with <code class="language-plaintext highlighter-rouge">L.Marker.defaultOptions ?? L.Marker.prototype.options</code>.</li>
+</ol>
+
+<p><code class="language-plaintext highlighter-rouge">include()</code>, <code class="language-plaintext highlighter-rouge">mergeOptions()</code> and <code class="language-plaintext highlighter-rouge">addInitHook()</code> keep their 1.x signatures. <code class="language-plaintext highlighter-rouge">setDefaultOptions()</code>, added in the 2.0
+alphas, is a deprecated alias of <code class="language-plaintext highlighter-rouge">mergeOptions()</code>. On 1.x, <code class="language-plaintext highlighter-rouge">addInitHook</code> on an ES class adds the hook to its parent,
+so it runs for every <code class="language-plaintext highlighter-rouge">L.Layer</code>. Add hooks to your own classes only on 2.0.</p>
+
+<p>If apps subclass your class with 1.x <code class="language-plaintext highlighter-rouge">extend()</code>, your class needs two more things on 1.x:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">extend()</code> copies only the parent’s own statics, so copy <code class="language-plaintext highlighter-rouge">extend</code>, <code class="language-plaintext highlighter-rouge">include</code>, <code class="language-plaintext highlighter-rouge">mergeOptions</code> and <code class="language-plaintext highlighter-rouge">addInitHook</code> from
+the Leaflet class onto yours.</li>
+  <li>A subclass’s <code class="language-plaintext highlighter-rouge">initialize()</code> calls its parent’s <code class="language-plaintext highlighter-rouge">initialize()</code>, not the constructor, so give your class an
+<code class="language-plaintext highlighter-rouge">initialize()</code> that runs the same setup.</li>
+</ul>
+
+<p>Declare both versions in <code class="language-plaintext highlighter-rouge">peerDependencies</code>: <code class="language-plaintext highlighter-rouge">"leaflet": "^1.9.0 || ^2.0.0-beta.1"</code>. A plain <code class="language-plaintext highlighter-rouge">^2.0.0</code> doesn’t match
+the betas, so npm refuses to install the plugin next to one. For <code class="language-plaintext highlighter-rouge">&lt;script&gt;</code> users of either version, publish a script
+build next to the module, as in <a href="PLUGIN-GUIDE.md#script-tags-and-the-global-build">the plugin guide</a>.</p>
+
+<p><a href="https://github.com/Leaflet/Leaflet.heat">Leaflet.heat</a> is a short, complete example of this recipe.
+<a href="https://github.com/Leaflet/Leaflet.markercluster">Leaflet.markercluster</a> is a larger one, and also supports
+subclassing with <code class="language-plaintext highlighter-rouge">extend()</code> (at the end of <code class="language-plaintext highlighter-rouge">src/MarkerClusterGroup.js</code>).</p>
+
+<h3 id="12-init-hooks-run-after-the-whole-constructor">12. Init hooks run after the whole constructor</h3>
+
+<p>Hooks added with <code class="language-plaintext highlighter-rouge">addInitHook</code> run once per instance, after the constructors of Leaflet’s own classes have
+finished. A hook on <code class="language-plaintext highlighter-rouge">Layer</code> sees a fully built <code class="language-plaintext highlighter-rouge">Polygon</code>, as in 1.x.</p>
+
+<p>For a class of your own that extends a Leaflet class, hooks run before the body of your constructor. If other
+code adds hooks to your class and they need its fields, mark the class with <code class="language-plaintext highlighter-rouge">static initHooks = true</code> and end its
+constructor with <code class="language-plaintext highlighter-rouge">this.callInitHooks()</code>.</p>
+
+<p>A hook that only creates a helper object (<code class="language-plaintext highlighter-rouge">layer.editing</code>, <code class="language-plaintext highlighter-rouge">map.pm</code>) or fills in a default option is often better
+as a lazy getter or an option read with a fallback. Both work on both versions and on instances created before the
+plugin loaded; see <a href="PLUGIN-GUIDE.md#adding-to-leaflet-classes">the plugin guide</a>.</p>
+
+<h3 id="13-removed-internals">13. Removed internals</h3>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Class.__super__</code> is gone; use <code class="language-plaintext highlighter-rouge">super</code> or <code class="language-plaintext highlighter-rouge">Object.getPrototypeOf()</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">L.Mixin.Events</code> is gone; extend <code class="language-plaintext highlighter-rouge">Evented</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">LineUtil._flat</code> and <code class="language-plaintext highlighter-rouge">Polyline._flat</code> → <code class="language-plaintext highlighter-rouge">LineUtil.isFlat</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Draggable</code> takes <code class="language-plaintext highlighter-rouge">(element, dragHandle, options)</code>. The third argument used to be <code class="language-plaintext highlighter-rouge">preventOutline</code>, and passing a
+boolean there throws. <code class="language-plaintext highlighter-rouge">DomUtil.preventOutline</code> and <code class="language-plaintext highlighter-rouge">restoreOutline</code> are gone; focus outlines use
+<code class="language-plaintext highlighter-rouge">:focus-visible</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">PosAnimation</code> is no longer exported.</li>
+  <li><code class="language-plaintext highlighter-rouge">DomEvent.PointerEvents</code>, <code class="language-plaintext highlighter-rouge">getWheelPxFactor</code> and <code class="language-plaintext highlighter-rouge">isExternalTarget</code> are gone. Pointer tracking is internal, and
+<code class="language-plaintext highlighter-rouge">Draggable</code> works outside a map without setup.</li>
+  <li><code class="language-plaintext highlighter-rouge">DomEvent</code> functions return nothing, so they can’t be chained.</li>
+  <li><code class="language-plaintext highlighter-rouge">DomUtil.setPosition</code> stores positions in a <code class="language-plaintext highlighter-rouge">WeakMap</code> instead of the <code class="language-plaintext highlighter-rouge">_leaflet_pos</code> property. Read them with
+<code class="language-plaintext highlighter-rouge">DomUtil.getPosition</code>.</li>
+  <li>The <code class="language-plaintext highlighter-rouge">_leaflet_events</code>, <code class="language-plaintext highlighter-rouge">_leaflet_disable_click</code>, <code class="language-plaintext highlighter-rouge">_leaflet_disable_events</code>, <code class="language-plaintext highlighter-rouge">_stopped</code> and
+<code class="language-plaintext highlighter-rouge">_leaflet_focus_handler</code> properties are no longer set on elements and events. Use
+<code class="language-plaintext highlighter-rouge">DomEvent.disableClickPropagation</code> and <code class="language-plaintext highlighter-rouge">DomEvent.stopPropagation</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">KeyboardHandler.keyCodes</code> → <code class="language-plaintext highlighter-rouge">KeyboardHandler.keys</code>, which holds <code class="language-plaintext highlighter-rouge">KeyboardEvent.key</code> values instead of key codes.</li>
+  <li><code class="language-plaintext highlighter-rouge">LayersControl.onRemove</code> takes <code class="language-plaintext highlighter-rouge">map</code>, like <code class="language-plaintext highlighter-rouge">onAdd</code>, and <code class="language-plaintext highlighter-rouge">collapse()</code> takes no event.</li>
+  <li><code class="language-plaintext highlighter-rouge">ZoomControl</code> and <code class="language-plaintext highlighter-rouge">ScaleControl</code> add their map listeners with the <code class="language-plaintext highlighter-rouge">getEvents()</code> control hook and have no
+<code class="language-plaintext highlighter-rouge">onRemove</code>, so a subclass should call <code class="language-plaintext highlighter-rouge">super.onRemove?.(map)</code>, which works on 1.x too.</li>
+  <li><code class="language-plaintext highlighter-rouge">Control#_refocusOnMap</code> is gone: controls keep focus after a click. Drop the call.</li>
+  <li><code class="language-plaintext highlighter-rouge">TileLayer#_getZoomForUrl(zoom)</code> takes the tile zoom instead of reading <code class="language-plaintext highlighter-rouge">_tileZoom</code>. Pass <code class="language-plaintext highlighter-rouge">coords.z</code>, which 1.x
+ignores.</li>
+  <li><code class="language-plaintext highlighter-rouge">Canvas</code> no longer handles pointer events itself, so <code class="language-plaintext highlighter-rouge">_onClick</code>, <code class="language-plaintext highlighter-rouge">_onPointerMove</code>, <code class="language-plaintext highlighter-rouge">_handlePointerHover</code>,
+<code class="language-plaintext highlighter-rouge">_handlePointerOut</code> and <code class="language-plaintext highlighter-rouge">_fireEvent</code> are gone. The map calls <code class="language-plaintext highlighter-rouge">_layerAt(e, click)</code> on each canvas renderer to find
+the path under the pointer, so override that to customize hit-testing.</li>
+  <li><code class="language-plaintext highlighter-rouge">openPopup()</code> without a <code class="language-plaintext highlighter-rouge">latlng</code> throws on a layer that has <code class="language-plaintext highlighter-rouge">_latlng</code> but no <code class="language-plaintext highlighter-rouge">getLatLng()</code>, <code class="language-plaintext highlighter-rouge">getCenter()</code> or
+<code class="language-plaintext highlighter-rouge">getBounds()</code>.</li>
+</ul>
+
+<h3 id="14-types-for-plugins">14. Types for plugins</h3>
+
+<p>Augment the <code class="language-plaintext highlighter-rouge">leaflet</code> module to add members to Leaflet classes:</p>
+
+<div class="language-ts highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kr">declare</span> <span class="kr">module</span> <span class="dl">'</span><span class="s1">leaflet</span><span class="dl">'</span> <span class="p">{</span>
+	<span class="kr">interface</span> <span class="nb">Map</span> <span class="p">{</span>
+		<span class="nl">editTools</span><span class="p">?:</span> <span class="nx">EditTools</span><span class="p">;</span>
+	<span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<p>Augment <code class="language-plaintext highlighter-rouge">Map</code>, not <code class="language-plaintext highlighter-rouge">LeafletMap</code>. Augmenting both loses one of them. A layer or control whose <code class="language-plaintext highlighter-rouge">getEvents()</code> adds its
+own map events should add them to <code class="language-plaintext highlighter-rouge">MapEventMap</code>.</p>
+
+<p>Subclasses pass their options and events as generic parameters:
+<code class="language-plaintext highlighter-rouge">class MyGroup extends FeatureGroup&lt;Layer, MyOptions&gt;</code>.</p>
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>

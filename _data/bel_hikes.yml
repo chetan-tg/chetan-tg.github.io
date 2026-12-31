@@ -1,0 +1,343 @@
+- name: Rurberg (DE)
+  region: Germany
+  location: Rurberg
+  dates:
+    - 2020-08-30
+  distance:
+  notes:
+  photos:
+    - url: /bel-hikes/17865723800019748.jpg
+      caption: Eiserbachsee
+
+
+- name: De Westhoek
+  region: West Vlaanderen
+  location: De Panne
+  dates:
+    - 2020-10-25
+  distance:
+  notes: 1st hike- Natuurreservaat De Westhoek
+  photos:
+    - url: /bel-hikes/18170455681026624.jpg
+      caption: Picture of sand dunes I took before the phone battery died.
+
+
+- name: Lac d'Eupen
+  region: Liege
+  location: Eupen
+  dates:
+    - 2021-03-13
+  distance:
+  notes:
+  photos:
+    - url: /bel-hikes/17976118051362473.jpg
+      caption: Lake created by a dam built on river Vesdre.
+
+
+- name: Muziekbos
+  region: Flemish Ardennes
+  location: Ronse
+  dates:
+    - 2022-04-18
+    - 2026-04-19
+    - 2026-10-25
+  distance:
+  notes: 1st hike- 15km loop from Ronse, during the blue bells season in Muziekbos;
+    2nd hike- 15km loop from Ronse, during the blue bells season in Muziekbos;
+    3rd hike- Opbrakel to Ronse (24km), Forests of Flemish Ardennes.
+  photos:
+    - url: /bel-hikes/17921017151202860.webp
+      caption: Blue bells
+    - url: /bel-hikes/17917798989148135.webp
+      caption: Tumulus (Bronze age burial mound) in the Muziekbos.
+    - url: /bel-hikes/18135864616660801.webp
+      caption: Mushrooms (Fly agaric?) in the Muziekbos.
+
+
+- name: Walk around Ghent
+  region: East Flanders
+  location: Ghent
+  dates:
+    - 2022-05-21
+    - 2023-01-01
+  distance:
+  notes: 1st hike- 15km walk including Afsnee, Bourgoyen-Ossemeersen; 2nd hike- 10km walk in Wondelgemsemeersen
+  photos:
+    - url: /bel-hikes/17935345541314634.webp
+      caption: Cormorants in Bourgoyen-Ossemeersen
+
+
+- name: La Roche-aux-Faucons
+  region: Liege
+  location: Esneux
+  dates:
+    - 2022-05-28
+  distance: 18 km
+  notes:
+  photos:
+    - url: /bel-hikes/18200626792083993.webp
+    - url: /bel-hikes/18298269370048901.webp
+
+
+- name: Through the Dijle Valley
+  region: Flemish Brabant
+  location: Leuven
+  dates:
+    - 2022-06-11
+  distance: 28 km
+  notes:
+  photos:
+    - url: /bel-hikes/17928084920501693.webp
+      caption: Through the Dijle valley
+
+
+- name: Theux to Spa via Franchimont
+  region: Liege
+  location: Spa
+  dates:
+    - 2022-06-25
+  distance: 15 km
+  notes:
+  photos:
+    - url: /bel-hikes/17935842596211653.webp
+      caption: Franchimont
+    - url: /bel-hikes/18300396511024581.webp
+      caption: Franchimont Castle
+
+
+- name: Knokke
+  region: West Flanders
+  location: Knokke
+  dates:
+    - 2022-08-21
+  distance: 18 km
+  notes:
+  photos:
+    - url: /bel-hikes/17887543835692225.webp
+      caption: Knokke beach
+
+
+- name: Denderhoutem
+  region: East Flanders
+  location: Denderhoutem
+  dates:
+    - 2022-09-11
+  distance: 20 km
+  notes:
+  photos:
+    - url: /bel-hikes/18028830088394297.webp
+
+
+- name: Tervuren Park
+  region: Brussels
+  location: Tervuren
+  dates:
+    - 2022-10-16
+  distance:
+  notes: Including visit to Africa museum
+  photos:
+    - url: /bel-hikes/17928082865451078.jpg
+      caption: Africa Museum
+
+
+- name: Saint-Denis and Bois des Aulnois
+  region: Hainaut
+  location: Nimy
+  dates:
+    - 2022-10-22
+  distance: 18km
+  notes:
+  photos:
+    - url: /bel-hikes/17904185150663102.jpg
+      caption: Chateau de Thieusies
+
+
+- name: Belseelse Bossen
+  region: East Flanders
+  location: Sinaai
+  dates:
+    - 2022-11-05
+  distance: 12km
+  notes: Sinaai to Sint-Niklaas
+  photos:
+    - url: /bel-hikes/17966057149965303.jpg
+      caption: Memorial to the Korean War in Romain De Vidtspark in Sint-Niklaas.
+
+
+- name: Bois de la Provision and Geraardsbergen
+  region: Hainaut
+  location: Lens
+  dates:
+    - 2022-11-13
+  distance:
+  notes: 15km hike from Cambron-Casteau to Lens, visit to Geraardsbergen on the way.
+  photos:
+    - url: /bel-hikes/18156346165263392.jpg
+      caption: from the Wall of Geraardsbergen
+
+
+- name: Hergnies (FR)
+  region: France
+  location: Hergnies
+  dates:
+    - 2023-03-12
+  distance: 15-20 km
+  notes:
+  photos:
+    - url: /bel-hikes/18036825331444509.webp
+      caption: Etang d'Amaury
+
+
+- name: Raspaillebos
+  region: East Flanders
+  location: Geraardsbergen
+  dates:
+    - 2023-04-15
+  distance:
+  notes: During the blue bells season
+  photos:
+    - url: /bel-hikes/17897446658787949.webp
+
+
+- name: Hallerbos
+  region: Brussels
+  location: Halle
+  dates:
+    - 2023-04-22
+  distance: 18km
+  notes: During the blue bells season
+  photos:
+    - url: /bel-hikes/17921420429619928.webp
+      caption: Blue bells
+
+
+- name: Trooz to Chaudfontaine
+  region: Liege
+  location: Chaudfontaine
+  dates:
+    - 2023-06-24
+  distance: 12km
+  notes:
+  photos:
+    - url: /bel-hikes/18290277469136900.webp
+      caption: Chaudfontaine
+
+
+- name: Mullerthal (LU)
+  region: Luxembourg
+  location: Echternach
+  dates:
+    - 2023-07-02
+  distance:
+  notes: Two trails in two days with overnight stay in Vianden
+  photos:
+    - url: /bel-hikes/17963021552591328.webp
+    - url: /bel-hikes/18019444255612318.webp
+      caption: Schiessentumple cascade
+    - url: /bel-hikes/18367001749038974.webp
+      caption: Vianden
+
+
+- name: Mechelse Heide
+  region: Limburg
+  location: Maasmechelen
+  dates:
+    - 2023-08-27
+  distance: 15km loop
+  notes:
+  photos:
+    - url: /bel-hikes/17995016702127005.webp
+
+
+- name: Lac de la Gileppe
+  region: Liege
+  location: Dolhain
+  dates:
+    - 2023-09-23
+  distance: 21km
+  notes:
+  photos:
+    - url: /bel-hikes/17973623393380231.webp
+
+
+- name: Reinhardstein Castle
+  region: Liege
+  location: Malmedy
+  dates:
+    - 2023-10-14
+  distance: 16km
+  notes: Sourbrodt to Malmedy
+  photos:
+    - url: /bel-hikes/18008540176968311.webp
+      caption: Cascade du Bayehon
+    - url: /bel-hikes/18047836093503874.webp
+      caption: La Warche
+
+
+- name: Vaulx Chercq Cinq Roques
+  region: Hainaut
+  location: Tournai
+  dates:
+    - 2024-01-27
+  distance: 15km loop
+  notes: There is amazing old industrial area along Scheldt river in Tournai with urbex feel to it.
+  photos:
+    - url: /bel-hikes/18038438983659356.webp
+      caption: ASBL chateau medival de vaulx
+    - url: /bel-hikes/18017907260014414.webp
+      caption: Grand Place du Tournai
+    - url: /bel-hikes/18005372909099074.webp
+      caption: ALC Tournai
+    - url: /bel-hikes/17907899705912698.webp
+    - url: /bel-hikes/17989221752606836.webp
+    - url: /bel-hikes/17995340273275725.webp
+    - url: /bel-hikes/18009341249036594.webp
+
+
+- name: Reading between the lines- Church
+  region: Limburg
+  location: Borgloon
+  dates:
+    - 2024-02-04
+  distance: 15km
+  notes: Ryckel to Borgloon; Path follows ancient roman highway.
+  photos:
+    - url: /bel-hikes/17868786600061413.webp
+      caption:
+
+
+- name:
+  region:
+  location:
+  dates:
+    - 2023-11-13
+  distance:
+  notes:
+  photos:
+    - url: /bel-hikes/-.jpg
+      caption:
+
+
+- name: In Flanders Fields
+  region: West Flanders
+  location: Ieper
+  dates:
+    - 2026-11-07
+  distance: 22 km loop
+  notes:
+  photos:
+    - url: /bel-hikes/17954706390310132.webp
+      caption: Hill-60
+
+
+- name: Beernem to Bruges Christmas market
+  region: West Flanders
+  location: Beernem
+  dates:
+    - 2026-11-21
+  distance: 24 km
+  notes:
+  photos:
+    - url: /bel-hikes/17901646986397724.webp
+      caption: Domein Ryckevelde
+
