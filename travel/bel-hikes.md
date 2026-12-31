@@ -104,3 +104,7 @@ document.querySelectorAll('.sort-btn').forEach(btn => {
 
 sortHikes('newest');
 </script>
+
+<br>
+
+Acknowledgement: Many of these hikes were done with [Meetup](https://www.meetup.com/) or other local hiking groups.
